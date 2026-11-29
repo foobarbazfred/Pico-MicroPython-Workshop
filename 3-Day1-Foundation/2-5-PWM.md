@@ -126,6 +126,11 @@ while True:
     time.sleep(0.01)
 ```
 
+#### ご参考
+可変抵抗(ボリューム、ポテンショメータ)には抵抗値の変化特性が線形のものと非線形のものがあり、カーブの種類を示す記号で分類されています。分類記号は以下
+- A系 ( 対数特性・Audio taper ): 回転角の途中までは抵抗値の変化が小さく、末端付近で急に大きく変わります。
+- B系 ( 線形特性・Linear taper ): 回転角と抵抗値が比例して変わります。本研修で使われているボリュームもB系です。
+- C系 ( 逆対数特性・Reverse log taper ): 回転初めに抵抗値が大きく変わり、末端付近では変化が小さくなります。
 
 #### 参考資料
 - https://micropython-docs-ja.readthedocs.io/ja/latest/rp2/quickref.html#pwm-pulse-width-modulation
