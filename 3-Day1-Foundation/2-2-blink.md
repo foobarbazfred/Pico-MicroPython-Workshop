@@ -85,6 +85,16 @@ while True:
     else:
         led.off()
 ```
+上記プログラムではウエイトを入れていないので、高速に回り続けます。Thonnyを使って上記プログラムを実行した場合、`print(sw.value())`の出力が早すぎて表示が間に合わず、1/0の変化を確認できない場合があります。そのような場合は、以下の様に`sleep()`関数でループ内にウエイトを入れてください
+```
+import time
+
+while True:
+    *ループ*
+    time.sleep(0.1)    # 0.1秒待つ
+```
+
+
 ### 補足説明
 GPIO とは General-Purpose Input/Output（汎用入出力）の略称です。汎用というのは、各GPIOピン(PAD)に対して、UART、 I2C、SPI等、複数の機能から一つを切り替えて使えるためです。<br>
 <img src="assets/gpio_functions.png" width=80%><br>
