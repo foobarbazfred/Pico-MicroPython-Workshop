@@ -109,6 +109,7 @@
       - [Node-REDによるダッシュボード](sup-3-2-dashboard-node-red.md)
       - [Pico2W上でWebServer構築、ブラウザ上でWidget表示](4-40-web-server.md)(基礎４と共通) 
       - [Python+NiceGUIによるオリジナルダッシュボード](sup-3-4-dashboard-nicegui.md)
+      - [Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)
     - 音楽や音声を再生する
       - 参考：音声合成LSIを利用(UART接続で発話できる)
       - I2Sによる音再生
