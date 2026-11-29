@@ -97,7 +97,7 @@ if response.status_code == 200:
     print("湿度:", data["main"]["humidity"], "%")
     print("風速:", data["wind"]["speed"], "m/s")
 else:
-    print("エラー:", data)
+    print("エラー:", response.text)
 
 ```
 上記コードを実行すると以下となります。(見出しの漢字を英語に換えています)
