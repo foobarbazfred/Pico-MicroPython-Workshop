@@ -74,5 +74,5 @@ print(sta.ifconfig())
 割り当てIPの情報は、シリアルコンソールやThonnyからCtl+DでMicroPythonに対してソフトウェアレベルの再起動をかけると起動時にもコンソールに表示されます。
 
 ### ご参考
-本テキストでは、MicroPython の組み込みモジュールを使ってWebServerを実現しています。外部ライブラリのmicrodotフレームワークを活用すると簡単にWebServerを実現できそうです。
+本テキストでは、MicroPython の組み込みモジュールを使ってWebServerを実現しています。外部ライブラリのmicrodotフレームワークを活用するともう少し短いコードでWebServerを実現できそうです。
 - microdotのサイト：https://microdot.readthedocs.io/
