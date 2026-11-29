@@ -122,6 +122,9 @@ file : [src/2-6-f-servo-sample-w-lib.py](src/2-6-f-servo-sample-w-lib.py)
 # file : 2-6-f-servo-sample-w-lib.py
 # 機能：mylib内で定義された servo制御関数、servo_rotate_horn()を使ったサンプルコード
 #
+from machine import Pin
+from machine import PWM
+
 from mylib import servo_rotate_horn
 from mylib import PWM_FREQ_SERVO       # 50Hz
 
