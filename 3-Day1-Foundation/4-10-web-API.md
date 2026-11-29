@@ -100,14 +100,14 @@ else:
     print("エラー:", response.text)
 
 ```
-上記コードを実行すると以下となります。(見出しの漢字を英語に換えています)
+上記コードを実行すると以下となります。
 ```
 $ python3 weathertest.py
-city: 東村山市
-weather: 晴天
-temp: 13 C
-hum: 55 %
-wind: 3.09 m/s
+都市名: 東村山市
+天気: 晴天
+気温: 7.03 C
+湿度: 45 %
+風速: 4.12 m/s
 ```
 MicroPythonでも同様にrequestsモジュールが提供されており、ほぼ同じようなソースコードでAPIを呼び出すことができます。
 MicroPython版天気情報取得プログラム
