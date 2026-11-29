@@ -90,3 +90,6 @@ Type "help()" for more information.
 2,488k free
 ```
 
+### 参考資料
+- 
+https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
