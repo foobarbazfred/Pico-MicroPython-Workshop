@@ -44,10 +44,6 @@ Connection successful
 リトライ回数を指定したboot.pyの全コードは以下を参照ください<br>
 [src/boot.py](src/boot.py)
 
-下記はThonnyを使ってREPL画面でCtrl-Dによりソフトウエアリセットを実施した結果です。ソフトウエアリセットにより、ハードウエアはリセットされませんが、MicroPythonが最初から実行されます。これによりboot.pyが読み込まれ、Wi-Fi接続がなされます。正しく接続できた場合、DHCPにより割り当てられたPico2WのIPが表示されます。
-
-<img src="assets/network_setup_messages_on_Thonny.png" width=60%>
-
 ### NTPによる時刻同期
 
 インターネット上では時刻同期サービスが提供されており、時刻同期用モジュールを使うことで、簡単に時刻同期が行えます。
@@ -85,7 +81,17 @@ time.localtime()
 
 boot.pyの全コードは以下を参照ください<br>
 [src/boot.py](src/boot.py)
-<br>
+
+上記boot.pyをPico2Wのファイルシステム(FLASHメモリ）に書き込んでください。MicroPythonが起動された後、boot.pyが存在していれば読み込まれて実行されます。
+
+下記はThonnyを使ってREPL画面でCtrl-Dによりソフトウエアリセットを実施した結果です。ソフトウエアリセットにより、ハードウエアはリセットされませんが、MicroPythonが最初から実行されます。これによりboot.pyが読み込まれ、Wi-Fi接続がなされます。正しく接続できた場合、DHCPにより割り当てられたPico2WのIPが表示されます。
+
+<img src="assets/network_setup_messages_on_Thonny.png" width=60%>
+
+Pico2Wに割り当てられたIPを再確認したい場合、以下を実行してください。用いているstaとは、boot.pyの中で、Wi-Fi接続する時に作成したNetworkオブジェクトが格納された変数です。
+```
+sta.ifconfig()
+```
 
 ### ネットワーク経由でモジュールをインストールする方法
 Pico2Wをネットワークに接続することで、モジュールのインストールもネットワーク経由で行うことが可能になります。ネットワーク経由でモジュールをインストールするには、mipモジュールを使用します。リポジトリに登録されているモジュールであれば、モジュール名を指定して、`mip.install(<ライブラリ名>)`を実行することで、指定したライブラリがネットワーク経由でインストールされます。
@@ -99,3 +105,6 @@ import mip
 mip.install(<ソースが公開されているURLパス>)
 ```
 
+### 参考資料
+- MicroPython 公式ドキュメント：RP2 用クイックリファレンス/ネットワーキング/WLAN
+   - https://micropython-docs-ja.readthedocs.io/ja/latest/rp2/quickref.html#wlan
