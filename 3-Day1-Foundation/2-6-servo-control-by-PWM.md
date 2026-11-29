@@ -105,7 +105,12 @@ servo_test()
 
 共通ライブラリ mylib.py  file : [src/lib/mylib.py](src/lib/mylib.py)
 
-上記ファイルをMicroPythonのファイルシステムに配置することで利用可能になります。
+上記ファイルをMicroPythonのファイルシステムに配置することで利用可能になります。Pico2Wのファイルシステム(FLASHメモリ上）にmylib.pyを配置してください。Thonnyを使って配置する場合以下の手順で配置できます。
+1. Thonnyを開いて、Pico2Wを接続
+2. 左側のFiles画面の下側Raspberry Pi Picoと書かれたエリア(ペイン)で右クリック、New Directory... と表示されるので、これを選択
+3. ディレクトリが聞かれるので、`lib`と入力、これにより`lib`フォルダが作られる
+4. mylib.pyのソースを右側ソースエリアに貼り付け
+5. 
 
 mylibにより提供される関数 servo_rotate_horn()を使うことでコードが短縮化できます。以下ソースコードのように利用できます。
 
