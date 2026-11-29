@@ -44,7 +44,4 @@ if stat:
         print("NTP sync failed:", e)
 
 #
-# import micropython shell
-#from upysh import *
-#
 #
