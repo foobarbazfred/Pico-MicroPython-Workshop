@@ -15,6 +15,7 @@ Arducam Shield Miniの外観<br>
 <img src="assets/IMG_Arducam_ShieldMini.png" width=400><br>
 画像は、Arducam Wikiより引用(https://docs.arducam.com/Arduino-SPI-camera/Legacy-SPI-camera/Camera-Models/)<br>
 カメラの性能により、2メガピクセル版(上段)と5メガピクセル版(下段)があります。5メガピクセル版のイメージセンサはOV5642が使われています。
+製品名：Arducam 5MP Plus OV5642 Mini Module Camera Shield SPI Camera Module for Arduino UNO Mega2560 Board & Raspberry Pi Pico
 
 ### カメラとの接続
 マイコンとカメラとの接続はSPIとI2Cの両方を使います。撮影時の画素やフォーマット等、カメラ制御はI2Cで行います。撮影された画像データはフレームバッファに格納されます。マイコンへの画像データ転送はSPIで行います。
