@@ -7,13 +7,14 @@ LCDコントローラ(PCF8574T/PCF8574AT)の仕様は、一般的なコントロ
 
 ### LCDの接続
 
-<img src="assets/LCD.png" width="600">
-
-シルク印刷では、GND : VSS, 3.3V : VDDとなっています
-
-LCDを以下で接続してください。(I2C(1)のデフォルトPIN配置）
+LCDを接続する回路図は以下です。
+LCDの制御信号(I2C)に対して以下のピン(GP番号)で接続してください。(I2C(1)のデフォルトPIN配置）
 - LCDのSCL：Pin(19)
 - LCDのSDA：Pin(18)
+
+<img src="assets/LCD.png" width="600">
+
+シルク印刷では、GND : VSS, 5V : VDDとなっています。LCDは電源が5Vでので、Pico2Wの物理ピン番号40番に接続してください。
 
 先ほど説明に従い、HW I2Cを使いI2C_1で接続してみます。
 ```
