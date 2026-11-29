@@ -89,6 +89,7 @@ Type "help()" for more information.
      2824 upysh2.py
 2,488k free
 ```
+upyshは便利ですが、Thonnyと相性が悪い様で、upyshが利用可能な状態の時、ThonnyのShellコマンドの応答が不安定になります。upyshを使ってファイル操作する場合はThonnyではなくTere Termをお使いください。
 
 ### 参考資料
 - MicroPython公式ドキュメント；MicroPython のリモート制御: mpremote
