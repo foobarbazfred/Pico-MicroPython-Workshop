@@ -126,5 +126,6 @@ while True:
 
 ### 参考資料
 - https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/mpu6050.py
-- https://product.tdk.com/ja/search/sensor/mortion-inertial/imu/info?part_no=MPU-6050
+- TDK MPU-6050 商品ページ
+   - https://product.tdk.com/ja/search/sensor/mortion-inertial/imu/info?part_no=MPU-6050
 - https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Register-Map1.pdf
