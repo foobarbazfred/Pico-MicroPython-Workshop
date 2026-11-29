@@ -20,18 +20,28 @@ I2C_SCL = 5
 I2C_SDA = 4
 
 i2c = I2C(I2C_CH, scl=Pin(I2C_SCL), sda=Pin(I2C_SDA), freq=20_000)
-print(hex(i2c.scan()[0]))
 ```
-実行してみます。
+関数`scan()`を実行してみます。実行する関数
+```
+i2c.scan()
+```
+実行結果
+```
+>>> i2c.scan()
+[104]
+```
+I2Cデバイスが１種類だけ接続されていることが分かります。16進表示させます。実行する関数
+```
+hex(i2c.scan()[0])
+```
+実行結果
 ```
 >>> hex(i2c.scan()[0])
 '0x68'
 ```
-
-MPU-6050用のドライバが提供されていますのでこれを使用します。
-
-- 公開場所：https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/mpu6050.py
-- mip等で取得する場合：https://raw.githubusercontent.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/master/Python/Python_Libraries/mpu6050.py
+モーションセンサ（MPU6050）を制御するには、MPU-6050内のレジスタを操作する必要があります。制御プログラムを１から作るのは大変ですが、MPU-6050用のドライバが提供されています。今回は提供されているドライバを使用します。
+- 公開場所 ： https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/mpu6050.py
+- mip等で取得する場合 ： https://raw.githubusercontent.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/master/Python/Python_Libraries/mpu6050.py
 
 多くのドライバは呼び出し側でI2Cバスを初期化して、初期化したI2Cの値を引数として渡しますが、mpu6050用ドライバ(mpu6050)ではドライバ側でI2Cを初期化します。ですので、ドライバの引数としてI2Cのチャンネル番号とGPIO番号を指定します。
 
