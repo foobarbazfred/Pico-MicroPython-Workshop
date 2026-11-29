@@ -9,7 +9,7 @@ LCDコントローラ(PCF8574T/PCF8574AT)の仕様は、一般的なコントロ
 
 <img src="assets/LCD.png" width="600">
 
-シルク印刷では、GND : VSS,3 .3V : VDDとなっています
+シルク印刷では、GND : VSS, 3.3V : VDDとなっています
 
 LCDを以下で接続してください。(I2C(1)のデフォルトPIN配置）
 - LCDのSCL：Pin(19)
