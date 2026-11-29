@@ -131,7 +131,7 @@ if response.status_code == 200:
     print("hum:", data["main"]["humidity"], "%")
     print("wind:", data["wind"]["speed"], "m/s")
 else:
-    print("error:", data)
+    print("error:", response.text)
 ```
 実行結果は以下です
 ```
@@ -189,7 +189,7 @@ if response.status_code == 200:
     print("hum:", data["main"]["humidity"], "%")
     print("wind:", data["wind"]["speed"], "m/s")
 else:
-    print("error:", data)
+    print("error:", response.text)
 ```
 Pico2Wで実行した結果は以下です
 ```
