@@ -5,6 +5,10 @@ Raspberry Pi Pico 2 W(略称、Pico2W)のボード上にはLEDが実装されて
 
 ボード上のLEDを点滅させるプログラムは以下です。`time.sleep(1)`により1秒待たせています。
 ```
+#
+# file:2-3-f-blink-on-board.py
+# 概要: ボード上のLEDを点滅させりプログラム
+#
 from machine import Pin
 import time
 
