@@ -62,7 +62,7 @@
     - 発展：[SDカードの利用(SPI接続)](3-40-SD-card.md)
   - 演習：センサ活用事例（全部はできないので選択）
     - 温湿度等の空気質測定結果をLCDに表示
-    - [空気質の情報をLCDに表示]()
+    - [空気質の情報をLCDに表示](3-6-CO2-sensor.md#%E6%BC%94%E7%BF%92lcd%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E7%A9%BA%E6%B0%97%E8%B3%AA%E3%82%92%E8%A1%A8%E7%A4%BA)
     - [障害物との距離をLCDに表示](3-8-distance-sensor.md#%E6%BC%94%E7%BF%92%E5%AF%BE%E8%B1%A1%E7%89%A9%E3%81%BE%E3%81%A7%E3%81%AE%E8%B7%9D%E9%9B%A2%E3%82%92%E8%A8%88%E6%B8%AC%E3%81%97%E3%81%A6lcd%E3%81%AB%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B)
       - 障害物との距離をLCDと音で表現
     - 距離センサで得た距離に連動して再生中の音の周波数を上下させる（[デジタル版テルミン](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/4-Day2-Practical/digital-Theramin.md)）
