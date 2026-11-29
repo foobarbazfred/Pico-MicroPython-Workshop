@@ -105,16 +105,18 @@ servo_test()
 
 共通ライブラリ mylib.py  file : [src/lib/mylib.py](src/lib/mylib.py)
 
-上記ファイルをMicroPythonのファイルシステムに配置することで利用可能になります。Pico2Wのファイルシステム(FLASHメモリ上）にmylib.pyを配置してください。Thonnyを使って配置する場合以下の手順で配置できます。
-1. Thonnyを開いて、Pico2Wを接続
+上記ファイルをMicroPythonのファイルシステムに配置することで利用可能になります。Pico2Wのファイルシステム(FLASHメモリ上）にmylib.pyを配置してください。配置する場所は、`lib/mylib.py`です。
+
+Thonnyを使って配置することができます。手順は以下です。
+1. Pico2WをPCに接続、Thonnyを開く
 2. 左側のFiles画面の下側Raspberry Pi Picoと書かれたエリア(ペイン)で右クリック、New Directory... と表示されるので、これを選択
-3. ディレクトリが聞かれるので、`lib`と入力、これにより`lib`フォルダが作られる
-4. mylib.pyのソースを右側ソースエリアに貼り付け
+3. ディレクトリ名を聞いてくるので、`lib`と入力、これにより新しいフォルダ、`lib`が作られる
+4. 画面右上のソースコードエリアにmylib.pyのソースコードを貼り付け
 5. save アイコンをクリックしてファイルを保存
 6. 保存時、PCか、Raspberry Pi か、を聞いてくるので、Raspberry Pi を選択
-7. ファイル名を聞いてくるので、lib配下、`mylib.py`を指定
+7. ファイル名を聞いてくるので、lib配下、`mylib.py`を指定、保存
 
-mylibにより提供される関数 servo_rotate_horn()を使うことでコードが短縮化できます。以下ソースコードのように利用できます。
+mylibにより提供される関数 servo_rotate_horn()を使うことでコードが短縮化できます。以下ソースコードのように利用できます。サーボ用ライブラリ（ドライバ）を使うことでソースコードが短くなります。
 
 file : [src/2-6-f-servo-sample-w-lib.py](src/2-6-f-servo-sample-w-lib.py)
 ```
@@ -139,7 +141,7 @@ servo_rotate_horn(servo, 90)
 
 <img src="assets/VR_SERVO.png" width="500">
 
-ボリューム軸の回転に連動してサーボのホーンを動かすプログラムは以下です。
+ボリューム軸の回転に連動してサーボのホーンを動かすプログラムは以下です。ボリュームを回してみて、回転に連動してサーボのホーンが回転するか確認しましょう。
 
 file : [src/2-6-ex-servo-volume-control.py](src/2-6-ex-servo-volume-control.py)
 ```
