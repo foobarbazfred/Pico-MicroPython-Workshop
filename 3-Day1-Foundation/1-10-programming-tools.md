@@ -16,12 +16,12 @@ MicroPythonのプログラミング方法として以下2種類挙げられま�
 (2)のソースコード試作中心の場合、よく使われるのはThonnyと思います。Thonnyは統合開発環境であり、コーディング以外にMicroPythonからの出力を表示し、さらに、グラフ化機能も実装されています。<br>
 <img src="assets/screen_thonny_chk_firm.png" width=600>
 
-### メンテナンスツール(CLI)
+### メンテナンスツール(CLI) mpremote
 複数のファイルのバックアップや更新作業を行いたい時、IDE等で１ファイルずつマイコンとの間でバックアップ、更新を行うのは手間がかかります。このような場合、メンテナンスツールを使うと、作業が自動化できます。
 MicroPython のリモート制御: mpremote<br>
 https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
 
-### コマンド例
+#### mpremote コマンド例
 
 RP2のFlash上に実現されているファイルシステム内の/lib配下のファイルを一覧表示
 ```
@@ -52,11 +52,11 @@ done
 python3 -m mpremote connect /dev/ttyS17  fs cp -r  ./lib  :/lib
 ```
 
-### MicroPython Shellのインストール
+### MicroPython用Shell upysh
 Pico2W上のFLASH領域はPCのディスクドライブのようにファイルシステムとして扱えます。Unixのshellコマンドのように、ファイル一覧(ls)、ディレクトリ作成(mkdir)、ファイル作成(newfile)が行えるシェル相当のツールも利用可能です。upyshと呼ばれます。upyshはビルドインモジュールではないので、別途インストールが必要です。
 shellコマンドを使えるようにするにはupysh (MicroPython Shell)をインストールします。ネットワークが接続済みであれば、mipコマンドでモジュールをインストールできます。<br>
 
-REPLによる操作
+REPLによる操作 (mipを使うにはPico2Wがネットワーク接続されている必要があります)
 ```
 import mip
 mip.install('upysh')
