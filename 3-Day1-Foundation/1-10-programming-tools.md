@@ -91,5 +91,5 @@ Type "help()" for more information.
 ```
 
 ### 参考資料
-- 
-https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
+- MicroPython公式ドキュメント；MicroPython のリモート制御: mpremote
+  - https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
