@@ -53,7 +53,6 @@
       - 参考：[人感センサ（デジタル1線）](3-9-pir-sensor.md)
       - 参考：[GPS（UART接続）](3-10-GPS.md)
     - 参考：[CMOSイメージセンサ(カメラ)](3-11-CMOS-camera.md)
-      - Arducam 5MP Plus OV5642 Mini Module Camera Shield SPI Camera Module for Arduino UNO Mega2560 Board & Raspberry Pi Pico
   - 出力装置
     - [キャラクタディスプレイ（I2C接続）](3-20-LCD-display.md)
     - 参考：[グラフィックディスプレイ(SPI接続)](3-21-graphic-display.md)  
