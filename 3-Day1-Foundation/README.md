@@ -23,7 +23,7 @@
      - ライブラリ活用(ライブラリ管理ツールによるモジュールインストール)
         - [マイコン用プログラム開発のために標準のPython(CPython)から拡張されている部分（ソフトとハードを合わせて説明）](1-6-micropython-summary.md)
 ### 基礎２：Input/Outputの基礎/Digital/Analog(PWM)
-  - [GPIO デジタル入出力  OUTPUT LED点滅 / INPUT  スイッチ入力](2-2-blink.md)
+  - [LED 点滅プログラム（通称Lチカ）(GPIO利用)](2-2-blink.md)
   - 参考：[配線が要らない最もシンプルなLED点滅](2-3-simple-blink.md)
   - [GPIO アナログ入力  AD変換　ボリューム(可変抵抗)入力](2-4-analog-value.md)
   - DigitalでAnalogを表現する-> PWM(Pulse Width Modulation)を使う
@@ -53,7 +53,6 @@
       - 参考：[人感センサ（デジタル1線）](3-9-pir-sensor.md)
       - 参考：[GPS（UART接続）](3-10-GPS.md)
     - 参考：[CMOSイメージセンサ(カメラ)](3-11-CMOS-camera.md)
-      - Arducam 5MP Plus OV5642 Mini Module Camera Shield SPI Camera Module for Arduino UNO Mega2560 Board & Raspberry Pi Pico
   - 出力装置
     - [キャラクタディスプレイ（I2C接続）](3-20-LCD-display.md)
     - 参考：[グラフィックディスプレイ(SPI接続)](3-21-graphic-display.md)  
@@ -63,6 +62,8 @@
     - 発展：[SDカードの利用(SPI接続)](3-40-SD-card.md)
   - 演習：センサ活用事例（全部はできないので選択）
     - 温湿度等の空気質測定結果をLCDに表示
+    - [モーションセンサで得られた加速度をLCDに表示](3-7-motion-sensor.md#%E6%BC%94%E7%BF%92%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%B5%E3%81%A7%E5%BE%97%E3%82%89%E3%82%8C%E3%81%9F%E5%8A%A0%E9%80%9F%E5%BA%A6%E3%82%92lcd%E3%81%AB%E8%A1%A8%E7%A4%BA)
+    - [空気質の情報をLCDに表示](3-6-CO2-sensor.md#%E6%BC%94%E7%BF%92lcd%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E7%A9%BA%E6%B0%97%E8%B3%AA%E3%82%92%E8%A1%A8%E7%A4%BA)
     - [障害物との距離をLCDに表示](3-8-distance-sensor.md#%E6%BC%94%E7%BF%92%E5%AF%BE%E8%B1%A1%E7%89%A9%E3%81%BE%E3%81%A7%E3%81%AE%E8%B7%9D%E9%9B%A2%E3%82%92%E8%A8%88%E6%B8%AC%E3%81%97%E3%81%A6lcd%E3%81%AB%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B)
       - 障害物との距離をLCDと音で表現
     - 距離センサで得た距離に連動して再生中の音の周波数を上下させる（[デジタル版テルミン](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/4-Day2-Practical/digital-Theramin.md)）
