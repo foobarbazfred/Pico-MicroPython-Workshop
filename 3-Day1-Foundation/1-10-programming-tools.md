@@ -95,3 +95,5 @@ Type "help()" for more information.
   - https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
 - MicroPython libraries 
   - https://github.com/micropython/micropython-lib/tree/master/micropython
+- GitHub: upysh.py
+  - https://github.com/micropython/micropython-lib/blob/master/micropython/upysh/upysh.py
