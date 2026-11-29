@@ -22,7 +22,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=35.7388919&lon=139.4607429&a
 ```
 lat=35.7388919&lon=139.4607429とは、職業大の正門の位置です
 
-例えば、CURLコマンドを使ってアクセスすると以下の情報が得られます。（鍵は置換しています）
+例えば、CURLコマンドを使ってアクセスすると以下の情報が得られます。（鍵は置換しています）。&が別の意味で解釈される場合があり、クオート等でURLを囲ってください。
 
 ```
 $ curl  'https://api.openweathermap.org/data/2.5/weather?lat=35.7388919&lon=139.4607429&appid=12345678abcdefg' | jq
