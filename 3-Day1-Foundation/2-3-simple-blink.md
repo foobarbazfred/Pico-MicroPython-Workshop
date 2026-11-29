@@ -23,6 +23,7 @@ while True:
     time.sleep(1)
     led.off()
     time.sleep(1)
+
 ```
 また、ボード上にはBOOTSELボタンがあります。このボタンは起動時のモードを指定するために使いますが、起動後は押しボタンスイッチとして使うことができます。BOOTSELボタンに連動してLEDが点灯するプログラムは以下。
 
@@ -44,6 +45,7 @@ while True:
         led.on()
     else:
         led.off()
+
 ```
 上記いずれも配線が不要ですぐに使えるLEDとスイッチです。
 
