@@ -1,5 +1,5 @@
 # ２－３ 参考：最もシンプルなLED点滅
-Raspberry Pi Pico 2 W(略称、Pico2W)のボード上にはLEDが実装されておりプログラムから点灯、消灯を制御できます。
+Raspberry Pi Pico 2 W(略称、Pico2W)のボード上にはLEDが実装されておりプログラムから点灯、消灯を制御できます。ボード上のLEDとスイッチを使いますので配線が不要であり、ファームが正しく焼けたかの確認にも適しています。
 
 <img src="assets/RP2W_onboard_LED_SW.png" width=400>
 
