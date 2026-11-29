@@ -58,6 +58,7 @@ while True:
 
 GPIO/LEDの状態表示に加え、On/Off制御も可能です。<br>
 <a href="src/web_server/rp2_webserver.py">Raspberry Pi Pico 2 WをWebServerとして動作させるソース</a><br>
+file : [src/web_server/rp2_webserver.py](src/web_server/rp2_webserver.py)
 
 <img src="assets/RP2_as_WebServer_kai.png" width=400><br>
 
