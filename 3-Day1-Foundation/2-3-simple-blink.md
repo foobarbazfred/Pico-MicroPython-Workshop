@@ -1,5 +1,5 @@
 # ２－３ 参考：最もシンプルなLED点滅
-Raspberry Pi Pico 2 W(略称、Pico2W)のボード上にはLEDが実装されておりプログラムから点灯、消灯を制御できます。
+Raspberry Pi Pico 2 W(略称、Pico2W)のボード上にはLEDが実装されておりプログラムから点灯、消灯を制御できます。ボード上のLEDとスイッチを使いますので配線が不要であり、ファームが正しく焼けたかの確認にも適しています。
 
 <img src="assets/RP2W_onboard_LED_SW.png" width=400>
 
@@ -9,7 +9,7 @@ file : [src/2-3-f-blink-on-board.py](src/2-3-f-blink-on-board.py)
 ```
 #
 # file:2-3-f-blink-on-board.py
-# 概要: ボード上のLEDを点滅させりプログラム
+# 概要: ボード上のLEDを点滅させるプログラム
 #
 from machine import Pin
 import time
@@ -23,6 +23,7 @@ while True:
     time.sleep(1)
     led.off()
     time.sleep(1)
+
 ```
 また、ボード上にはBOOTSELボタンがあります。このボタンは起動時のモードを指定するために使いますが、起動後は押しボタンスイッチとして使うことができます。BOOTSELボタンに連動してLEDが点灯するプログラムは以下。
 
@@ -44,6 +45,7 @@ while True:
         led.on()
     else:
         led.off()
+
 ```
 上記いずれも配線が不要ですぐに使えるLEDとスイッチです。
 

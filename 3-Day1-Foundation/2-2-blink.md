@@ -1,5 +1,6 @@
 # 2-2 LED 点滅プログラム（通称Lチカ）
 
+まずはLEDとスイッチを使ってLEDを点灯、点滅させましょう。<br>
 Raspberry Pi Pico 2 Wのピン配置は以下となっています。GPIO番号(図中、GPnn(nnは数字)と表記)をよくご確認ください。
 <img src="assets/pico-2-w-pinout.png" width=800><br>
 
@@ -8,7 +9,7 @@ Raspberry Pi Pico 2 Wのピン配置は以下となっています。GPIO番号(
 #### 回路図
 <img src="assets/Schematics_LED_SW.png" width=400><br>
 #### 実体配線図
-ご参考に実体配線図も示します。
+ご参考に実体配線図も示します。配線ミスを防ぐため、ジャンパの色分けをされることをお勧めします。3.3Vは赤、GNDは黒、信号線はそれ以外の色を使うと決めておくと、誤って電源をショートさせたり、プラスマイナスを逆に接続するミスが低減できます。また、電源レーンも色に合わせて接続し、赤のレーンは3.3V供給専用として利用されることをお勧めします（基本的に3.3Vで回路を組みます。誤って5Vを供給しないため）。
 
 <img src="assets/breadboard_wiring_diagram_LED_SW.png" width=400><img src="assets/LED_part_illustration.png" width=150>
 
