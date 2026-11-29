@@ -110,7 +110,9 @@ servo_test()
 2. 左側のFiles画面の下側Raspberry Pi Picoと書かれたエリア(ペイン)で右クリック、New Directory... と表示されるので、これを選択
 3. ディレクトリが聞かれるので、`lib`と入力、これにより`lib`フォルダが作られる
 4. mylib.pyのソースを右側ソースエリアに貼り付け
-5. 
+5. save アイコンをクリックしてファイルを保存
+6. 保存時、PCか、Raspberry Pi か、を聞いてくるので、Raspberry Pi を選択
+7. ファイル名を聞いてくるので、lib配下、`mylib.py`を指定
 
 mylibにより提供される関数 servo_rotate_horn()を使うことでコードが短縮化できます。以下ソースコードのように利用できます。
 
