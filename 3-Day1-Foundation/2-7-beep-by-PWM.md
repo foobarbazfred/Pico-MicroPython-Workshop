@@ -37,7 +37,7 @@ https://pim.murata.com/ja-jp/pim/details/?partNum=PKM22EPPH4001-B0
 - https://khufrudamonotes.com/frequencies-for-equal-tempered-scale
 - https://www.asahi-net.or.jp/~hb9t-ktd/music/Japan/Research/DTM/freq_map.html
 
-簡単に、中央のド付近(4オクターブ)の音階と周波数を抜粋します
+中央のド付近(4オクターブ)の音階と周波数を抜粋します。
 
 | 音名 | 記号 |  周波数(Hz) |
 |--|--|--|
