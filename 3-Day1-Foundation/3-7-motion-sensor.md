@@ -6,7 +6,7 @@
 - 6-Axis MEMS MotionTracking™ Device
 - I2Cで接続、3.3V電源
 
-MPU6050との接続はI2Cを使用します。回路図は以下です。
+MPU6050との接続はI2Cを使用します。回路図は以下です。電源が供給されるとモーションセンサが搭載されたボード上の赤いLEDが点灯します。
 
 <img src="assets/MPU6050.png" width="600">
 
