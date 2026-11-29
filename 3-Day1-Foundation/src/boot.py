@@ -1,4 +1,8 @@
 #
+# file : boot.py
+# Raspberry Pi Pico 2 W 起動時に読み込まれるプログラム
+# 機能： (1) Wi-Fi ネットワークに接続します(SSID/PASSWDを設定してください)
+#        (2) NTPサーバに接続して時刻同期します      
 #
 import network
 import time

@@ -104,7 +104,7 @@ gyro: (X軸の角速度、Y軸の角速度、Z軸の角速度) (単位は角度/
 ## 演習：モーションセンサで得られた加速度をLCDに表示
 
 応用例として、加速度をLCDに表示しましょう。サンプルソースは以下です。表示内容や表示形式は用途に応じて改良してください。
-LCDとの接続ピンは、`scl=Pin(19), sda=Pin(18)`を使っています。
+LCDとの接続ピンは、`scl=Pin(19), sda=Pin(18)`を使っています。キャラクタディスプレイの使い方は、[キャラクタ液晶ディスプレイの利用](3-20-LCD-display.md)を参照してください。
 
 file : [src/3-7-ex-motion-lcd.py](src/3-7-ex-motion-lcd.py)
 ```
@@ -139,9 +139,7 @@ while True:
     lcd.clear()
     lcd.putstr(f'{accel[0]/16384:.1f},{accel[1]/16384:.1f},{accel[2]/16384:.1f}\n')
     #lcd.putstr(f'X:{gyro[0]/131:2.0f} Y:{gyro[1]/131:2.0f} Z:{gyro[2]/131:2.0f}')
-    time.sleep(0.2)
-
-
+    time.sleep(0.5)  # wait for 500ms
 ```
 ## モーションセンサの応用例
 1. モーションセンサとLCDキャラクタディスプレイ

@@ -103,7 +103,7 @@ if __name__ == '__main__':
 ```
 ## 演習：LCDを使って空気質を表示
 CO2センサで取得できた空気質情報をLCDに表示しましょう。LCDセンサの表示領域は2行12桁ですので、表示のしかたを工夫してください。
-LCDの配線方法は＃＃＃をご参照ください。LCDの初期化とサンプルコードは以下の通りです。
+LCDの初期化とサンプルコードは以下の通りです。キャラクタディスプレイの使い方は、[キャラクタ液晶ディスプレイの利用](3-20-LCD-display.md)を参照してください。LCDとの接続は、`scl=Pin(19), sda=Pin(18)`を使っています。
 ```
 #
 # file : 3-20-f-lcd-display.py
@@ -114,9 +114,11 @@ from machine import I2C
 from I2C_LCD import I2CLcd
 LCD_ADDR = 0x27
 
+# setup LCD
 i2c_1 = I2C(1, scl=Pin(19), sda=Pin(18), freq=40_000)
 lcd = I2CLcd(i2c_1, LCD_ADDR, 2, 16)
 
+# display messages to LCD
 lcd.clear()
 lcd.move_to(0, 0)   # clearすると0,0に設定されますが念のため
 lcd.putstr(" ### Hello and \n  good bye ####")

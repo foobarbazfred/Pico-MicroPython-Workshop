@@ -1,5 +1,5 @@
 #
-# file: 3-7-ex-motion-lcd.py
+# file : 3-7-ex-motion-lcd.py
 # 機能：6軸モーションセンサ(MPU6050)から取得した加速度の値をI2C接続のLCDディスプレイに表示するサンプル
 #
 import time
@@ -29,5 +29,4 @@ while True:
     lcd.clear()
     lcd.putstr(f'{accel[0]/16384:.1f},{accel[1]/16384:.1f},{accel[2]/16384:.1f}\n')
     #lcd.putstr(f'X:{gyro[0]/131:2.0f} Y:{gyro[1]/131:2.0f} Z:{gyro[2]/131:2.0f}')
-    time.sleep(0.2)
-
+    time.sleep(0.5)  # wait for 500ms
