@@ -9,7 +9,7 @@ Raspberry Pi Pico 2 Wのピン配置は以下となっています。GPIO番号(
 #### 回路図
 <img src="assets/Schematics_LED_SW.png" width=400><br>
 #### 実体配線図
-ご参考に実体配線図も示します。
+ご参考に実体配線図も示します。配線ミスを防ぐため、ジャンパの色分けをされることをお勧めします。3.3Vは赤、GNDは黒、信号線はそれ以外の色を使うと決めておくと、誤って電源をショートさせたり、プラスマイナスを逆に接続するミスが低減できます。
 
 <img src="assets/breadboard_wiring_diagram_LED_SW.png" width=400><img src="assets/LED_part_illustration.png" width=150>
 
