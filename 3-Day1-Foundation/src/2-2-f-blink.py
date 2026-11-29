@@ -1,18 +1,16 @@
 #
-# file:2-2-f-blink.py
-# 概要: 押しボタンスイッチの入力に応じてLEDを点灯/消灯する基本プログラム
+# file:2-3-f-blink-on-board.py
+# 概要: ボード上のLEDを点滅させるプログラム
 #
 from machine import Pin
+import time
 
-# setup
-led = Pin(16, Pin.OUT)
-sw = Pin(15, Pin.IN, Pin.PULL_UP)
+# setup for LED Pin
+led = Pin('LED', Pin.OUT)
 
-# loop
+# loop; LED blink
 while True:
-    print(sw.value())
-    if sw.value() == 0:
-        led.on()
-    else:
-        led.off()
-
+    led.on()
+    time.sleep(1)
+    led.off()
+    time.sleep(1)
