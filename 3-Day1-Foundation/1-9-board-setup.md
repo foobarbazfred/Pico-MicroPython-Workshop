@@ -26,7 +26,7 @@ BOOTSELボタンはボードの5番ピン付近にある押しボタンです。
 
 IDEツール、Thonnyによるインストール例
 
-<img src="assets/install_firm_by_thonny_00.png" width=80%>
+<img src="assets/install_firm_by_thonny_00.png" width=40%>
 
 ## Pico2WのFLASHを何もない状態に戻す方法
 Pico2WのFLASHメモリに書き込んだboot.pyに致命的なバグがありREPLが起動できない場合があります。boot.pyを消そうとしてMicroPythonファームを再度焼いてもFLASH領域のユーザプログラムが温存されるため、boot.pyが消えずに残ります（よってREPLで起動できない状態が続きます）。
