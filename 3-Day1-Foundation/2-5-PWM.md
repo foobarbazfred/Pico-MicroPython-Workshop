@@ -14,7 +14,7 @@ MicroPythonにはPWMを簡単に取り扱うための関数が用意されてい
 
 <img src='assets/LED_blink.png' width=400>
 
-PWMを使ってPWMの設定可能な低い周波数(8Hz @システムクロック125MHz)、duty:50%で点滅させるプログラムは以下です。PWMにより生成されるパルスは以下の図になります。
+PWMを使ってPWMの設定可能な低い周波数(8Hz @システムクロック125MHz)、duty:50%で点滅させるプログラムは以下です。PWMにより生成されるパルスは以下の図になります。1秒間に８回点滅しますので目で確認することができます。
 
 <img src="assets/fig_pwm_8hz.png" width=80%>
 
@@ -36,7 +36,7 @@ machine.freq(125_000_000)
 pwm0 = PWM(Pin(PWM_OUTPUT_PIN), freq=8, duty_u16=int(0xffff/2))
 ```
 
-PWMを使ってLEDの明るさを周期的に変化させるプログラムは以下です。PWMにより生成されるパルスは以下の図になります。1秒間に８回点滅しますので目で確認することができます。
+PWMを使ってLEDの明るさを周期的に変化させるプログラムは以下です。PWMにより生成されるパルスは以下の図になります。
 
 <img src="assets/fig_pwm_2khz.png" width=80%>
 
