@@ -149,14 +149,18 @@ APIの呼び出し時、lang=jaと設定しているので晴天と漢字で返�
 
 研修用Weather APIのURLと呼び出し方は以下の通りです
 ```
-https://287vqq2f1a.execute-api.ap-northeast-1.amazonAAA.com/default/OpenWeatherProxy?lat=<lat>&lon=<lon>&api_key=<api_key>
+https://287vqq2f1a.execute-api.ap-northeast-1.amazon.com/v1/OpenWeatherProxy?lat=<lat>&lon=<lon>&api_key=<api_key>
 ```
 api_keyは研修の際にお伝えします。応答JSONはWeatherAPIの仕様と同じです。マイコンからの利用を想定して応答文字コードはen(English)を指定しています。
 
 動作確認用に、Curlで実行する例は以下です。
 ```
-API_KEY='aaaabbbbccccc123'
-curl "https://287vqq2f1a.execute-api.ap-northeast-1.amazonAAA.com/default/OpenWeatherProxy?lat=35.7&lon=139.5&api_key=${API_KEY}" 
+API_KEY='0123aabbbccc'
+URL='https://287vqq2f1a.execute-api.ap-northeast-1.amazonaws.com/v1/OpenWeatherProxy'
+LAT='35.7'
+LON='139.5'
+
+curl "${URL}?lat=${LAT}&lon=${LON}&api_key=${API_KEY}" 
 ```
 
 MicroPythonからの呼び出し例は以下です。
@@ -168,7 +172,7 @@ file : [src/4-10-web-api-weather-proxy.py](src/4-10-web-api-weather-proxy.py)
 # 機能： WebAPI　OpenWeatherProxyを経由して、OpenWeatherが提供する天気予報を取得する
 #
 import urequests
-BASE_URL='https://287vqq2f1a.execute-api.ap-northeast-1.amazonAAA.com/default/OpenWeatherProxy'
+BASE_URL='https://287vqq2f1a.execute-api.ap-northeast-1.amazon.com/default/OpenWeatherProxy'
 
 LOCATION=(35.7388919, 139.4607429)
 API_KEY='0123aabbbccc'
