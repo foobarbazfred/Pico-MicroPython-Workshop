@@ -9,7 +9,7 @@ file : [src/2-3-f-blink-on-board.py](src/2-3-f-blink-on-board.py)
 ```
 #
 # file:2-3-f-blink-on-board.py
-# 概要: ボード上のLEDを点滅させりプログラム
+# 概要: ボード上のLEDを点滅させるプログラム
 #
 from machine import Pin
 import time
