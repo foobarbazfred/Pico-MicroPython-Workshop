@@ -11,6 +11,17 @@ GP26（物理ピン番号は31番ピン）に対して0V(GND)か3.3Vに接続し
 ```
 adc.read_u16()         # read value, 0-65535 across voltage range 0.0V - 3.3V
 ```
+16進表示した方が分かりやすいので、16進関数`hex()`を使うと以下
+```
+hex(adc.read_u16())    # read value, 0x0-0xffff across voltage range 0.0V - 3.3V
+```
+繰り返し出力させる場合は以下
+```
+import time
+while True:
+    print(hex(adc.read_u16()))
+    time.sleep(0.5)
+```
 GP26に0Vの電圧がかかっている場合、adc.read_u16()の値は0になります。一方、3.3Vの電圧がかかっている場合、adc.read_u16()の値は65535(0xffff)になります。<br>
 <img src="assets/ad_convert_graph.png" width="400"><br>
 ADCを使うことにより0Vから3.3Vの間で変化する電圧を数値化することができます。回路を変更して可変抵抗を使って0Vから3.3Vまでの電圧を発生させてみます。回路図は以下です。可変抵抗にかける電圧は3.3Vを使ってください。誤って5Vを接続しないように注意してください。
