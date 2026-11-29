@@ -44,6 +44,10 @@ Connection successful
 リトライ回数を指定したboot.pyの全コードは以下を参照ください<br>
 [src/boot.py](src/boot.py)
 
+下記はThonnyを使ってREPL画面でCtrl-Dによりソフトウエアリセットを実施した結果です。ソフトウエアリセットにより、ハードウエアはリセットされませんが、MicroPythonが最初から実行されます。これによりboot.pyが読み込まれ、Wi-Fi接続がなされます。正しく接続できた場合、DHCPにより割り当てられたPico2WのIPが表示されます。
+
+<img src="assets/network_setup_messages_on_Thonny.png" width=60%>
+
 ### NTPによる時刻同期
 
 インターネット上では時刻同期サービスが提供されており、時刻同期用モジュールを使うことで、簡単に時刻同期が行えます。
