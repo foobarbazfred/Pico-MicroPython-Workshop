@@ -40,7 +40,7 @@ i2c.scan()
 
 Sensirion公式ドライバは大規模なため、今回は研修用に最小限のコードを書きました。
 
-- Git上のドライバ置き場所 [src/lib/scd41.py](src/lib/scd41.py)
+- Git上のドライバ置き場所 file : [src/lib/scd41.py](src/lib/scd41.py)
 - MicroPython側での置き場所： /lib/scd41.py
 
 ### ドライバをMicroPython環境(/lib)にインストールする方法
