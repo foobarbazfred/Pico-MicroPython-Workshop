@@ -58,5 +58,13 @@ Done
      2529 simple.mpy
 2,504k free
 ```
+upyshライブラリが未導入の場合、'os.listdir(')関数を使うとファイルシステム上のファイルを確認することができます。下記のように、`os.listdir()`関数を使うことで、/lib/umqttフォルダ配下に、simple.pyファイルがインストールされたことが分かります。
+```
+>>> import os
+>>> os.listdir('/lib')
+['I2C_LCD.py', 'LCD_API.py', 'hc_sr04.py', 'mpu6050.py', 'mylib.py', 'scd41.py', 'ssl.mpy', 'umqtt']
+>>> os.listdir('/lib/umqtt')
+['simple.mpy']
+```
 
 
