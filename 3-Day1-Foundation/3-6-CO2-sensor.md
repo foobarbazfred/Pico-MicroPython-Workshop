@@ -55,7 +55,7 @@ mip.install('https://raw.githubusercontent.com/foobarbazfred/Pico-MicroPython-Wo
 ```
 
 ### CO2測定プログラム
-libに配置したscd41用ドライバを使ってCO2を測定するプログラムです。1分おきに空気質の情報をシリアルコンソールに出力します。
+libに配置したscd41用ドライバを使ってCO2を測定するプログラムです。1分おきに空気質の情報をシリアルコンソールに出力します。１分よりも短い周期で測定したい場合は、`time.sleep(60)`の待ち時間の値を短く設定してください。
 
 file : [src/3-6-f-co2-sensor.py](src/3-6-f-co2-sensor.py)
 ```
