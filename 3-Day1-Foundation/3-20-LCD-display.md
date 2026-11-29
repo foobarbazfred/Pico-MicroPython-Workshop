@@ -103,6 +103,13 @@ lcd.putstr(" ### Hello and \n  good bye ####")
 
 The serial-to-parallel IC chip used in this module is PCF8574T (PCF8574AT), and its default I2C address is 0x27(0x3F).
 
+#### ご参考
+I2CLcdが提供する関数
+```
+>>> dir(lcd)
+[ *略* , 'clear', 'move_to', 'putstr', 'cursor_x', 'cursor_y', 'display_off', 'backlight_on', 'hide_cursor', 'display_on', 'show_cursor', 'blink_cursor_on', 'blink_cursor_off', 'backlight_off', 'putchar', 'custom_char', *略*]
+```
+
 ###  参考資料
   - https://cdn.sparkfun.com/assets/2/7/5/5/f/st7066.pdf
   - FreeNoveから提供されるLCD用ドライバ
