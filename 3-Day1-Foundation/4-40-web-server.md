@@ -1,10 +1,19 @@
 # 4-40 RP2をWebServerとして動かす
 
-MicroPythonにはSocketモジュールが存在しており、RP2をWebServerとして稼働させることができます。以下はMicroPython公式ドキュメントで紹介されている簡単なWebServerの例です。
+MicroPythonにはSocketモジュールが存在しており、RP2をWebServerとして稼働させることができます。
+
+
+## デザインパターン；パターン４
+
+|パターン名|構成図|特徴|
+|--|--|--|
+|パターン４：Webサーバ機能を持つマイコン|<img src="assets/archi_type_02.png" width=500><br>注：この図の矢印はネットワークの接続方向を示しています|・Webサーバによりブラウザから閲覧可能<br>・同一LAN内から複数メンバが出力結果参照可<br>・努力次第でグラフ化可能(手作り)<br>・努力次第でブラウザからマイコン配下の機器制御可能(手作り)|
+
+以下はMicroPython公式ドキュメントで紹介されている簡単なWebServerの例です。
 
 https://docs.micropython.org/en/latest/esp8266/tutorial/network_tcp.html#simple-http-server
 
-80番ポートでTCPソケットをListenしています。パソコンのWebブラウザから、Pico2WのIPに対して、例えば、http://192.168.10.100:80 等のURLでアクセスすることで、Pico2WはTCPのセッションを確立させ、GPIO Pinの状態を取得してHTMLを作成し、Webブラウザに返却します。ESP8266用のデモソースですが、Pico2Wでも動かすことができます。
+80番ポートでTCPソケットをListenしています。パソコンのWebブラウザから、Pico2WのIPに対して、例えば、http://192.168.10.100:80 等のURLでアクセスすることで、MicroPython(Pico2W)はTCPのセッションを確立させ、GPIO Pinの状態を取得してHTMLを作成し、Webブラウザに返却します。ESP8266用のデモソースですが、Pico2Wでも動かすことができます。
 
 ```
 import machine
