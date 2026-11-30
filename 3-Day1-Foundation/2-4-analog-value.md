@@ -82,3 +82,7 @@ while True:
 
 ### ご参考；Thonnyのグラフ描画機能
 Thonnyにはグラフ描画機能があります。AD変換された値をグラフ化して確認できます。[Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)をご参照ください。
+
+### 参考資料
+- MicroPython 公式ドキュメント：クラス ADC -- アナログ-デジタル変換
+   - https://micropython-docs-ja.readthedocs.io/ja/latest/library/machine.ADC.html#machine-adc
