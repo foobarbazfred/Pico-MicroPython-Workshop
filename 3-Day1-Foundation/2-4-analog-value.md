@@ -2,9 +2,18 @@
 
 RP2350にはアナログで入力された値をデジタル値に変換するアナログデジタルコンバータ(ADC)が搭載されています。ADCは3チャンネル搭載されています(ADC0, ADC1, ADC2)。GP番号は、GP26, GP27, GP28 です。
 
-<img src="assets/rp2350-adc-pins.png" width=80%>
+<img src="assets/rp2350-adc-pins.png" width=70%>
 
-今回はADC0(GP26)を使用します。ADCの初期化は以下です。
+今回はADC0(GP26)を使用します。回路図は以下です。可変抵抗にかける電圧は3.3Vを使ってください。誤って5Vを接続しないように注意してください。
+
+<img width="394" height="479" alt="image" src="assets/analog-value-circuit.png">
+
+#### 実体配線図
+ご参考に実体配線図も示します。
+
+<img src="assets/breadboard_wiring_diagram_VR.png" width=50%>
+
+ADCの初期化は以下です。
 ```
 from machine import ADC, Pin
 adc = ADC(Pin(26))     # create ADC object on ADC pin
@@ -26,14 +35,8 @@ while True:
 ```
 GP26に0Vの電圧がかかっている場合、adc.read_u16()の値は0になります。一方、3.3Vの電圧がかかっている場合、adc.read_u16()の値は65535(0xffff)になります。<br>
 <img src="assets/ad_convert_graph.png" width="400"><br>
-ADCを使うことにより0Vから3.3Vの間で変化する電圧を数値化することができます。回路を変更して可変抵抗を使って0Vから3.3Vまでの電圧を発生させてみます。回路図は以下です。可変抵抗にかける電圧は3.3Vを使ってください。誤って5Vを接続しないように注意してください。
+ADCを使うことにより0Vから3.3Vの間で変化する電圧を数値化することができます。回路を変更して可変抵抗を使って0Vから3.3Vまでの電圧を発生させてみます。
 
-<img width="394" height="479" alt="image" src="assets/analog-value-circuit.png">
-
-#### 実体配線図
-ご参考に実体配線図も示します。
-
-<img src="assets/breadboard_wiring_diagram_VR.png" width=400>
 
 上記回路図において、可変抵抗を回転させると、可変抵抗の中央の端子は0Vから3.3Vまで変化します。この電圧がGP26/ADC0にかかります。マイコンではAD変換により、かかっている電圧を0-65535 ( 0xffff ) の幅の値で表現します。
 アナログ値を取得して一定周期でコンソール画面に出力するプログラムとしてまとめると以下です
