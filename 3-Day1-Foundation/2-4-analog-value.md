@@ -30,6 +30,11 @@ ADCを使うことにより0Vから3.3Vの間で変化する電圧を数値化�
 
 <img width="394" height="479" alt="image" src="assets/analog-value-circuit.png">
 
+#### 実体配線図
+ご参考に実体配線図も示します。
+
+<img src="assets/breadboard_wiring_diagram_VR.png" width=400>
+
 上記回路図において、可変抵抗を回転させると、可変抵抗の中央の端子は0Vから3.3Vまで変化します。この電圧がGP26/ADC0にかかります。マイコンではAD変換により、かかっている電圧を0-65535 ( 0xffff ) の幅の値で表現します。
 アナログ値を取得して一定周期でコンソール画面に出力するプログラムとしてまとめると以下です
 
