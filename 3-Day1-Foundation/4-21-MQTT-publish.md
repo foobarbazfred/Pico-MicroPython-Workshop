@@ -16,8 +16,10 @@
 - message: {"value" : ＜value＞ }               # ＜value＞ := 0 - 100　(上位0埋めなし、任意の桁数)
 
 1秒おきにMQTTブローカにメッセージを送信する例です。メッセージのデータ形式はJSONです
+file : [src/4-21-f-MQTT-publish.py](src/4-21-f-MQTT-publish.py)
 ```
 #
+# file : 4-21-f-MQTT-publish.py
 # MQTT Publish Sample
 #   publish random value
 # 
