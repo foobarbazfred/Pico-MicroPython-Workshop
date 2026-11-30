@@ -1,6 +1,6 @@
 #
-#
-# WebServer sample by Raspberry Pi Pico 2 W
+# file : rp2_webserver.py
+# WebServer sample for Raspberry Pi Pico 2 W
 # v0.01 (2025/10/25)
 #
 #
