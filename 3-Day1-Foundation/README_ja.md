@@ -74,7 +74,7 @@
   - WebAPIと接続して情報取得
     - [指定した場所の天気情報を天気予報サイトから取得](4-10-web-API.md)
   - MQTTによるメッセージ送受信
-    - [MQTT概要](4-20-MQTT-service.md)
+    - [MQTTサービスを使う](4-20-MQTT-service.md)
     - [MQTT メッセージ送信](4-21-MQTT-publish.md)
     - MQTT メッセージ受信
   - [IoT プラットフォームの利用](4-30-IoT-PF.md)
