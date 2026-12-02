@@ -76,7 +76,7 @@
   - MQTTによるメッセージ送受信
     - [MQTTサービスを使う](4-20-MQTT-service.md)
     - [MQTT メッセージ送信](4-21-MQTT-publish.md)
-    - MQTT メッセージ受信
+    - [MQTT メッセージ受信](4-22-MQTT-subscribe.md)
   - [IoT プラットフォームの利用](4-30-IoT-PF.md)
   - [Pico2W上でWebServer構築、ブラウザ上でWidget表示](4-40-web-server.md)（補講３と共通）
   - 演習：インターネット活用アプリ試作
