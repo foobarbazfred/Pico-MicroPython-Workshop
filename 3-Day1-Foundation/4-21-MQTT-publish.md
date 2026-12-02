@@ -47,21 +47,27 @@ def reconnect():
     time.sleep(5)
     client.reconnect()
 
+#
 # setup
-
+#
 try:
     client = connect()
 except OSError as e:
     reconnect()
 
+#
 # loop
-
+#
 while True:
    value = random.randint(1, 100)  # random number 1-100
    msg = json.dumps({"value": value})
    print('send message %s on topic %s' % (msg, TOPIC))
    client.publish(TOPIC, msg, qos=0)
    time.sleep(1)
+
+#
+# client.disconnect()
+#  
 
 #
 # end of source
@@ -73,5 +79,9 @@ file : [src/mqtt_dashboard/dashboard.html](src/mqtt_dashboard/dashboard.html)<br
 
 上記HTMLファイルをブラウザで表示すると、JavaScriptが実行され、MQTT Clientとして動作します。トピックとして、handson/sensor/volume/user001  ～　handson/sensor/volume/user016をサブスクライブしています。<img src="assets/mqtt_dashboard.png" width=600><br>
 補足：このコードはCopilotに依頼して生成したままです。(JS苦手なので生成AIに丸投げで自分では何も加工していません)<br>改めて読み直すと、Topicsの上位階層でサブスクライブした方が良いのではと思いました。
+
+
+### 参考資料
+- https://github.com/micropython/micropython-lib/tree/master/micropython/umqtt.simple
 
    
