@@ -36,7 +36,9 @@ CLIENT_ID = f'rpi_pico_{MEMBER_ID:03d}'
 
 # define for call back when received message
 def sub_cb(topic, msg):
-    print(topic, msg)
+    topic_str = topic.decode('utf-8', 'replace')
+    msg_str = topic.decode('utf-8', 'replace')
+    print(topic_str, msg_str)
 
 def connect():
     print(f'Connected to MQTT Broker {BROKER}')
