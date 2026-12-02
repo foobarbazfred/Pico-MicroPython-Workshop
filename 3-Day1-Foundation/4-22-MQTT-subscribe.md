@@ -48,25 +48,23 @@ def reconnect():
     client.reconnect()
 
 # setup
-
 try:
     client = connect()
 except OSError as e:
     reconnect()
 
 # loop
-
 while True:
    value = random.randint(1, 100)  # random number 1-100
    msg = json.dumps({"value": value})
    print('send message %s on topic %s' % (msg, TOPIC))
    client.publish(TOPIC, msg, qos=0)
    time.sleep(1)
-
-### 参考資料
-- https://github.com/micropython/micropython-lib/tree/master/micropython/umqtt.simple
 #
 # end of source
 #
 ```
+
+### 参考資料
+- https://github.com/micropython/micropython-lib/tree/master/micropython/umqtt.simple
 
