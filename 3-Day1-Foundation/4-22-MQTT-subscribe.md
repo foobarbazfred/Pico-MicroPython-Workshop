@@ -43,6 +43,7 @@ def connect():
     client = MQTTClient(CLIENT_ID, BROKER, PORT)
     client.set_callback(sub_cb)
     client.connect()
+    client.subscribe(TOPIC)
     return client
 
 def reconnect():
