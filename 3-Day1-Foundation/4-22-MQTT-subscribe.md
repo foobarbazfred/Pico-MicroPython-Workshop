@@ -65,7 +65,11 @@ while True:
     client.check_msg()
     print('.',end='')
     time.sleep(1)
-    
+
+#
+# clinet.disconnect()
+#
+   
 #
 # end of source
 #
