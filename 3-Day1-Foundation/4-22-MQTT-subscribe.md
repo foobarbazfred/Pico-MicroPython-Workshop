@@ -25,8 +25,6 @@ file : [src/4-22-f-MQTT-subscribe.py](src/4-22-f-MQTT-subscribe.py)
 #   subscribe some value
 # 
 import time
-import random
-import json
 from umqtt.simple import MQTTClient
 
 # define MQTT Broker
@@ -36,9 +34,14 @@ TOPIC = "handson/sensor/volume"
 MEMBER_ID = 1
 CLIENT_ID = f'rpi_pico_{MEMBER_ID:03d}'
 
+# define for call back when received message
+def sub_cb(topic, msg):
+    print(topic, msg)
+
 def connect():
     print(f'Connected to MQTT Broker {BROKER}')
     client = MQTTClient(CLIENT_ID, BROKER, PORT)
+    client.set_callback(sub_cb)
     client.connect()
     return client
 
@@ -55,11 +58,8 @@ except OSError as e:
 
 # loop
 while True:
-   value = random.randint(1, 100)  # random number 1-100
-   msg = json.dumps({"value": value})
-   print('send message %s on topic %s' % (msg, TOPIC))
-   client.publish(TOPIC, msg, qos=0)
-   time.sleep(1)
+    client.check_msg()
+    time.sleep(1)
 #
 # end of source
 #
