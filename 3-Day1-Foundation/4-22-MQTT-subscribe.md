@@ -1,4 +1,4 @@
-# 4-21 MQTTメッセージを発行(publish)
+# 4-21 MQTTメッセージを購読(subscribe)
 
 ## デザインパターン
 
@@ -6,22 +6,22 @@
 |--|--|--|
 |パターン２：MQTT ブローカを介した情報発信と受信|<img src="assets/archi_type_03.png" width=500><br>(図の矢印はデータ(情報)が流れる方向を示しています)|・MQTT ブローカを介することで、遠隔地のメンバが参照可能<br>・MQTT Clientによるデータ表示<br>・JSによるデータビューア(手作り)<br>・マイコン側がMQTT Subscribeすることで遠隔からのメッセージを受信し、遠隔からマイコン配下のデバイスを制御可能|
 
-## MQTTライブラリを使ったPublish
+## MQTTライブラリを使ったSubscribe
 
-単純なサンプルとして、一定周期でメッセージを発行する例を示します。メッセージのフォーマットは一般的にJSONが用いられます。
+単純なサンプルとして、メッセージを購読する例を示します。メッセージのフォーマットは一般的にJSONが用いられます。
 
 - 接続先ブローカ：broker.emqx.io
 - ポート番号：1883
-- TOPICS： handson/sensor/volume/<user_ID>     #   <user_id>  := 受講者ID（001-016) (上位0埋め3桁数字)
-- message: {"value" : ＜value＞ }               # ＜value＞ := 0 - 100　(上位0埋めなし、任意の桁数)
+- TOPICS： handson/sensor/volume     #  
+- message: {"value" : ＜value＞ }    # ＜value＞ := 0 - 100　(上位0埋めなし、任意の桁数)
 
-1秒おきにMQTTブローカにメッセージを送信する例です。メッセージのデータ形式はJSONです
-file : [src/4-21-f-MQTT-publish.py](src/4-21-f-MQTT-publish.py)
+MQTTブローカから不定期に送られてくるメッセージを受信する例です。メッセージのデータ形式はJSONです
+file : [src/4-22-f-MQTT-subscribe.py](src/4-22-f-MQTT-subscribe.py)
 ```
 #
-# file : 4-21-f-MQTT-publish.py
+# file : 4-22-f-MQTT-subscribe.py
 # MQTT Publish Sample
-#   publish random value
+#   subscribe some value
 # 
 import time
 import random
@@ -31,10 +31,9 @@ from umqtt.simple import MQTTClient
 # define MQTT Broker
 BROKER = "broker.emqx.io"
 PORT = 1883
-TOPIC_BASE = "handson/sensor/volume/user"
+TOPIC = "handson/sensor/volume"
 MEMBER_ID = 1
 CLIENT_ID = f'rpi_pico_{MEMBER_ID:03d}'
-TOPIC = TOPIC_BASE + f"{MEMBER_ID:03d}"
 
 def connect():
     print(f'Connected to MQTT Broker {BROKER}')
@@ -67,11 +66,4 @@ while True:
 # end of source
 #
 ```
-本当に送信できているのか？を確認するためのIoTダッシュボードのサンプルは以下です。PCのブラウザを使ってHTMLファイルをダウンロードしてブラウザで開いてください。
 
-file : [src/mqtt_dashboard/dashboard.html](src/mqtt_dashboard/dashboard.html)<br>
-
-上記HTMLファイルをブラウザで表示すると、JavaScriptが実行され、MQTT Clientとして動作します。トピックとして、handson/sensor/volume/user001  ～　handson/sensor/volume/user016をサブスクライブしています。<img src="assets/mqtt_dashboard.png" width=600><br>
-補足：このコードはCopilotに依頼して生成したままです。(JS苦手なので生成AIに丸投げで自分では何も加工していません)<br>改めて読み直すと、Topicsの上位階層でサブスクライブした方が良いのではと思いました。
-
-   
