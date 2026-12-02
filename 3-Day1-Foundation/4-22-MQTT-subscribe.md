@@ -59,7 +59,9 @@ except OSError as e:
 # loop
 while True:
     client.check_msg()
+    print('.',end='')
     time.sleep(1)
+    
 #
 # end of source
 #
