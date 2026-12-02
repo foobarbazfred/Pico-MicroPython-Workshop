@@ -63,6 +63,8 @@ while True:
    client.publish(TOPIC, msg, qos=0)
    time.sleep(1)
 
+### 参考資料
+- https://github.com/micropython/micropython-lib/tree/master/micropython/umqtt.simple
 #
 # end of source
 #
