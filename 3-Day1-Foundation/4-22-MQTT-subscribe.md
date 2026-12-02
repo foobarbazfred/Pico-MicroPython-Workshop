@@ -30,7 +30,7 @@ from umqtt.simple import MQTTClient
 # define MQTT Broker
 BROKER = "broker.emqx.io"
 PORT = 1883
-TOPIC = "handson/sensor/volume"
+TOPIC = "handson/sensor/volume/001"
 MEMBER_ID = 1
 CLIENT_ID = f'rpi_pico_{MEMBER_ID:03d}'
 
