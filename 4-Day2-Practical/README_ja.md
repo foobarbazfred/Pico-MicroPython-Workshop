@@ -67,7 +67,7 @@
   - （Unixが動く普通の）Raspberry Pi 上で、NiceGUIを走らせてIoT Dashboardを自作することも可能です。<br>[NiceGUIによるGUI実装](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/3-Day1-Foundation/sup-4-1-dashboard-nicegui.md)
   - Raspberry Pi 上で ThingsBoardを使うこともできます。
     - https://thingsboard.io/
-    - https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/3-Day1-Foundation/sup-3-1-dashboard-thigsboard.md
+    - [ThingsBoardによるIoT プラットフォーム実装](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/3-Day1-Foundation/sup-3-1-dashboard-thigsboard.md)
 
 ## プロトタイプ開発成果
 - [2025年度講習　受講者様による試作アプリの記録](hands-on-projects)
