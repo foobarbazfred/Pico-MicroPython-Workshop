@@ -212,9 +212,13 @@ error: {"error": "Forbidden: Invalid API key"}
    - https://www.p2pquake.net/develop/json_api_v2/
  - ISSの緯度経度
    - http://api.open-notify.org/iss-now.json
+   - ```curl http://api.open-notify.org/iss-now.json```
  - ZenQuotes：英語の名言をランダムで返却するWebAPI
    - https://zenquotes.io/api/random
+   - ```curl  https://zenquotes.io/api/random```
  - Bored API：退屈しのぎにやること提案
    - https://www.boredapi.com/api/activity
+   - ```curl https://www.boredapi.com/api/activity```
  - Cat Fact API：ランダムな猫の豆知識
-   - https://catfact.ninja/fact 
+   - https://catfact.ninja/fact
+   - ```curl https://catfact.ninja/fact```
