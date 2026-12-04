@@ -44,3 +44,7 @@ https://micropython.org/download/
    - 電池ホルダ付きか（単３、単４駆動）
 
 マイコンのコアの種類が何であるかに関して、MicroPythonを使う上では抽象化（隠蔽）されているため、アプリケーション開発においてソフトへの影響はほとんどありません。一方で、MicroPythonをカスタマイズするためMicroPython自体のビルドが必要になった時、ターゲットとするコアのアーキテクチャによって必要なコンパイラやSDKなどのビルドツールが異なります。どのコアを使っているかに関係して、ビルドの難易度や入手できる情報量も変わってくると思われます。
+
+### メモ
+- Seeed Studio XIAO ESP32S3 with MicroPython
+  - https://wiki.seeedstudio.com/xiao_esp32s3_with_micropython/
