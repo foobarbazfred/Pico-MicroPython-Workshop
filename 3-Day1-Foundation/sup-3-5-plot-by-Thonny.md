@@ -24,7 +24,7 @@ while True:
     x = 10 * random.random()
     y = 10 * random.random()
     z = 10 * random.random()
-    print(x, y, z)
+    print(f'value x:{x}, value y:{y}, value z:{z}')
     time.sleep(1)
 ```
 上記のように、Thonnyを使うことで手軽にグラフ化できます。
