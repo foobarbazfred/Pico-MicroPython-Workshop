@@ -11,13 +11,13 @@ NiceGUI + Pythonによる自作dashboardの表示例<br>
 - Python+NiceGUI(Streamlit)を使ってWebServiceを開発、PCかRPi上でWebServiceを稼働させる
 - NiceGUI/Streamlitの場合Widgetが用意されており、画面構築は比較的容易(VisualProgrammingよりは手間)
 - 自分で実装するので自由度が高い、表示対象データの特性に最適化可能
-- セキュリティ面から、インターネット上でのサービス提供は不可
+- セキュリティ面から、試作したWebServiceをインターネット上で公開するのは不可
 - ローカルネットワーク環境からの利用に留めるべき
-- IoTプロトタイプ試作の学びに適する
+- IoTプロトタイプ試作の学習に向くと思います
    - センサ→マイコン(RP2W)→MQTTブローカ→IoTダッシュボード自作(onPC/RPi)というIoTシステムの試作を通してシステム設計開発を学べる
 
 
 ### ソース一式
 - NiceGUIを用いたdashboard 構築　Pythonソース<br>[dashboard_nicegui.py](src/mqtt_dashboard/dashboard_nicegui.py)
 
-上記ソースはRaspberry Pi(Linuxが動く版)やWSL内のUbuntuで実行してください。実行に際して、NiceGUIパッケージが必要です。
+上記ソースは生成AIに自動作成してもらった例です。一部修正を入れています。Raspberry Pi(Linuxが動く版)やWSL内のUbuntuで実行してください。実行に際して、NiceGUIパッケージが必要です。
