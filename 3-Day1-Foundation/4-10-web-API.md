@@ -214,7 +214,7 @@ error: {"error": "Forbidden: Invalid API key"}
    - ```curl https://api.p2pquake.net/v2/history```
 - 飛行情報取得API
   - https://opensky-network.org/
-  - 成田空港の飛行機の情報を取得する ： ```https://opensky-network.org/api/states/all?lamin=35.52&lamax=35.58&lomin=139.75&lomax=139.82``` 
+  - 成田空港の飛行機の情報を取得する ： ```curl 'https://opensky-network.org/api/states/all?lamin=35.52&lamax=35.58&lomin=139.75&lomax=139.82'``` 
 - ISSの緯度経度
    - http://api.open-notify.org/iss-now.json
    - ```curl http://api.open-notify.org/iss-now.json```
