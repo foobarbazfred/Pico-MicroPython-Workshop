@@ -212,6 +212,9 @@ error: {"error": "Forbidden: Invalid API key"}
 - 地震API
    - https://www.p2pquake.net/develop/json_api_v2/
    - ```curl https://api.p2pquake.net/v2/history```
+- 飛行情報取得API
+  - https://opensky-network.org/
+  - ```curl https://opensky-network.org/xx/xx/xx``` 
 - ISSの緯度経度
    - http://api.open-notify.org/iss-now.json
    - ```curl http://api.open-notify.org/iss-now.json```
