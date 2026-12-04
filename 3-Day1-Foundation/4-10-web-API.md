@@ -208,7 +208,9 @@ error: {"error": "Forbidden: Invalid API key"}
 ### その他API
 - OpenMetro：天気予報WebAPI
    - https://open-meteo.com/
- - ZenQuotes：英語の名言をランダムで返却するWebAPI
-   - https://zenquotes.io/api/random
  - ISSの緯度経度
    - http://api.open-notify.org/iss-now.json
+ - 地震API
+   - https://www.p2pquake.net/develop/json_api_v2/
+ - ZenQuotes：英語の名言をランダムで返却するWebAPI
+   - https://zenquotes.io/api/random
