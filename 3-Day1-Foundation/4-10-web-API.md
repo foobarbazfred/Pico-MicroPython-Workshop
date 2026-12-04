@@ -1,4 +1,4 @@
-# 4-10 ネットワーク経由でWebAPIに接続して情報取得
+# 4-10 WebAPIを使って情報取得
 
 ## Internet上のWebService
 
