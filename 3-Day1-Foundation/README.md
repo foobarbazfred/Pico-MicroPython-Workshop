@@ -1,4 +1,4 @@
-# １日目セミナーテーマ
+# 基礎編（１日目）
 
 ### 基礎１：マイコンについて、Pythonについて、MicroPythonについて
 
@@ -73,22 +73,23 @@
   - [インターネット接続(Wi-Fi接続)  NTP接続](4-2-WiFi-setup.md)
   - WebAPIと接続して情報取得
     - [指定した場所の天気情報を天気予報サイトから取得](4-10-web-API.md)
+    - いろんなWebAPI紹介
   - MQTTによるメッセージ送受信
     - [MQTTサービスを使う](4-20-MQTT-service.md)
     - [MQTT メッセージ送信](4-21-MQTT-publish.md)
-    - MQTT メッセージ受信
+    - [MQTT メッセージ受信](4-22-MQTT-subscribe.md)
   - [IoT プラットフォームの利用](4-30-IoT-PF.md)
   - [Pico2W上でWebServer構築、ブラウザ上でWidget表示](4-40-web-server.md)（補講３と共通）
   - 演習：インターネット活用アプリ試作
     - 気象情報提供APIにアクセス、天気情報を得てLCDに表示、サーボで天気（雨・曇り・晴）や気温を示す
-    - 遠隔地のRPiをリモート操作 (VRで先方のNeoPixelを光らせる 等)
+    - 遠隔地のPico2Wをリモート操作 (SWやVRで先方のLEDやNeoPixelを光らせる 等)
   - 参考：IoT PF活用、ビジュアル化
     - IoT PFにデータをアップロード、計測データ見える化
 
-## 時間がまだある場合の補講
+## 時間がある場合の補講
 
 - 補講１：MicroPythonの性能、チューニング、リソース管理
-  - 性能の考え方、性能改善のアプローチ 
+  - [性能の考え方、性能改善のアプローチ](sup-1-1-speed-of-emb-system.md) 
   - [MicroPythonの実行性能を上げる方法](sup-1-2-mpy-perf.md)
   - [MicroPythonとC言語の性能差](sup-1-3-mpy-vs-c-perf.md)
   - Heapメモリの管理（無節操に使うとMemory Exceptionでプログラムが中断(MicroPythonが落ちる?)）、作って良い配列の最大サイズは？(Heap
