@@ -206,5 +206,7 @@ error: {"error": "Forbidden: Invalid API key"}
 緯度経度はGoogleMap等を使うと正確な値を入手できます。調べたい地点の緯度経度を指定すると、WebAPIにより現在の天気が取得できます。
 
 ### その他API
-- OpenMetroという天気APIもあります
+- OpenMetro：天気予報WebAPI
    - https://open-meteo.com/
+ - ZenQuotes：英語の名言をランダムで返却するWebAPI
+   - https://zenquotes.io/api/random
