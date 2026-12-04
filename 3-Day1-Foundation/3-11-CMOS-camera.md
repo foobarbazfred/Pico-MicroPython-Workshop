@@ -84,6 +84,8 @@ ardu.read_pixels(buf)
 ドライバを作り込めば可能です（サンプルコードを読み解いて、どのレジスタに設定すればよいかが分かれば追加開発可能です）
 非圧縮の画像であるため、MicroPythonでエッジ検出や二値化への変換に利用できます。
 
+### Arducam + グラフィックディスプレイのサンプルコード
+
 撮影した画像をグラフィックディスプレイに表示するコードは以下です。（ソースが長くなるのでグラフィックディスプレイの初期化は省略しています）。グラフィックディスプレイを含めたデモソースは以下に置いています。
 
 file : [src/3-11-ex-arducam-lcd.py](src/3-11-ex-arducam-lcd.py)
@@ -133,6 +135,7 @@ RP2350(150MHz)の環境で、撮影->描画の処理に900msかかります。�
 
 
 ### 参考資料
+- https://github.com/foobarbazfred/micropython/tree/main/camera/Arducam_5MP_Plus
 - https://docs.arducam.com/Arduino-SPI-camera/Legacy-SPI-camera/Camera-Models/
 - Arducam-Shield-Mini-5MP-Plus
   - https://docs.arducam.com/Arduino-SPI-camera/Legacy-SPI-camera/Hardware/Arducam-Shield-Mini-5MP-Plus/
