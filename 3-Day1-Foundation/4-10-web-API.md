@@ -210,3 +210,5 @@ error: {"error": "Forbidden: Invalid API key"}
    - https://open-meteo.com/
  - ZenQuotes：英語の名言をランダムで返却するWebAPI
    - https://zenquotes.io/api/random
+ - ISSの緯度経度
+   - http://api.open-notify.org/iss-now.json
