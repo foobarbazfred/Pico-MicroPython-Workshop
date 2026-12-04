@@ -1,4 +1,4 @@
-# MicroPythonの性能改善
+# 1.2 MicroPythonの処理速度改善
 MicroPythonで試作した際、データ取り込みや取り込んだデータの処理速度が若干不足する場合があります。MicroPythonの公式ドキュメントに高速化手法が紹介されています。
 
 MicroPython 性能の最大化
