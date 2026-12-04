@@ -48,3 +48,4 @@ https://micropython.org/download/
 ### メモ
 - Seeed Studio XIAO ESP32S3 with MicroPython
   - https://wiki.seeedstudio.com/xiao_esp32s3_with_micropython/
+  - https://akizukidenshi.com/goodsaffix/esp32-s3_datasheet_en.pdf
