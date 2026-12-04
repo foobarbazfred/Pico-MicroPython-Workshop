@@ -1,8 +1,8 @@
 # 1.2 MicroPythonの速度改善
 MicroPythonで試作した際、データ取り込みや取り込んだデータの処理速度が若干不足する場合があります。MicroPythonの公式ドキュメントに高速化手法が紹介されています。
 
-MicroPython 性能の最大化
-ドキュメントURL:https://micropython-docs-ja.readthedocs.io/ja/latest/reference/speed_python.html
+- MicroPython 性能の最大化
+  - ドキュメントURL:https://micropython-docs-ja.readthedocs.io/ja/latest/reference/speed_python.html
 
 処理速度改善のためには、まず最初に、アルゴリズムやコードを改良して無駄な処理や演算量を減らす取り組みが重要です。ソースコード上もう削減できないという場合に、実装コードをレジスタ直接アクセス方式に書き替えたり、native/viper修飾子（デコレータ）による最適化を導入して処理速度を高速化することが可能です。
 このような手法を用いることで、どの程度処理が早くなるのか処理時間を計測しました。
