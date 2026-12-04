@@ -27,4 +27,5 @@ while True:
     print(f'value x:{x}, value y:{y}, value z:{z}')
     time.sleep(1)
 ```
-上記のように、Thonnyを使うことで手軽にグラフ化できます。
+補足：コロン区切りでラベルを付けると、グラフ右下に系列名が表示されます。
+
