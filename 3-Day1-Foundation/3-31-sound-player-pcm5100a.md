@@ -1,4 +1,4 @@
-# I2SによるDAコンバータとの接続
+# 3-31 I2SによるDAコンバータとの接続
 
 デジタル化された音データを送受信するための仕様として、I2S (Inter-IC Sound)があります。これはNXPにより策定された仕様であり、下記の信号線で音データが送信されます。I2Sは、デジタル マイクやADC（Analog to Digital Converter）、DAC（Digital to Analog Converter）とマイコンとの接続で使われます。
 - 16bit/24bit長の音データ : SD(Serial Data) 別名(SDATA/DIN(Audio Data input))
