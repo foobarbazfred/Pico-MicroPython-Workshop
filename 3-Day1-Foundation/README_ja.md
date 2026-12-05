@@ -73,7 +73,7 @@
   - [インターネット接続(Wi-Fi接続)  NTP接続](4-2-WiFi-setup.md)
   - WebAPIと接続して情報取得
     - [指定した場所の天気情報を天気予報サイトから取得](4-10-web-API.md)
-    - いろんなWebAPI紹介
+    - [いろんな情報取得用WebAPI](4-10-web-API.md#%E3%81%9D%E3%81%AE%E4%BB%96api%E6%83%85%E5%A0%B1%E3%82%92%E5%8F%96%E5%BE%97%E3%81%A7%E3%81%8D%E3%82%8B%EF%BD%81%EF%BD%90%EF%BD%89)
   - MQTTによるメッセージ送受信
     - [MQTTサービスを使う](4-20-MQTT-service.md)
     - [MQTT メッセージ送信](4-21-MQTT-publish.md)
