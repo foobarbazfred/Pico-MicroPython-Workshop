@@ -32,3 +32,7 @@ source .venv/bin/activate
 python -m pip install nicegui
 python -m pip install paho-mqtt
 ```
+Python仮想環境から抜けるのは以下コマンド
+```
+deactivate
+```
