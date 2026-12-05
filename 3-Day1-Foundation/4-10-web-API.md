@@ -25,7 +25,7 @@ latitude=35.738361&longitude=139.461611とは、職業大の正門の位置で�
 例えば、CURLコマンドを使ってアクセスすると以下の情報が得られます。（鍵は置換しています）。&が別の意味で解釈される場合があり、クオート等でURLを囲ってください。
 
 ```
-$ curl  'https://api.openweathermap.org/data/2.5/weather?latitude=35.738361&longitude=139.461611&appid=12345678abcdefg' | jq
+$ curl  'https://api.openweathermap.org/data/2.5/weather?latitude=35.738361&longitude=139.461611&appid=12345678abcdefg' | jq '.'
 
 {
   "coord": {
@@ -34,38 +34,38 @@ $ curl  'https://api.openweathermap.org/data/2.5/weather?latitude=35.738361&long
   },
   "weather": [
     {
-      "id": 800,
-      "main": "Clear",
-      "description": "clear sky",
-      "icon": "01n"
+      "id": 803,
+      "main": "Clouds",
+      "description": "broken clouds",
+      "icon": "04n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 285.76,
-    "feels_like": 284.54,
-    "temp_min": 285.13,
-    "temp_max": 288.9,
-    "pressure": 1015,
-    "humidity": 56,
-    "sea_level": 1015,
-    "grnd_level": 1006
+    "temp": 283.95,
+    "feels_like": 282.86,
+    "temp_min": 283.21,
+    "temp_max": 285.57,
+    "pressure": 1018,
+    "humidity": 68,
+    "sea_level": 1018,
+    "grnd_level": 1008
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.06,
-    "deg": 340
+    "speed": 3.09,
+    "deg": 270
   },
   "clouds": {
-    "all": 0
+    "all": 75
   },
-  "dt": 1764589970,
+  "dt": 1796475726,
   "sys": {
     "type": 2,
     "id": 2009679,
     "country": "JP",
-    "sunrise": 1764538409,
-    "sunset": 1764574144
+    "sunrise": 1796420207,
+    "sunset": 1796455719
   },
   "timezone": 32400,
   "id": 7279570,
