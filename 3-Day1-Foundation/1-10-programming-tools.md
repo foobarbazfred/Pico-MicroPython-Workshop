@@ -52,7 +52,7 @@ python3 -m mpremote connect /dev/ttyS17  fs cp -r  ./lib  :/lib
 ```
 
 ### MicroPython用Shell upysh
-Pico2W上のFLASH領域はPCのディスクドライブのようにファイルシステムとして扱えます。Unixのshellコマンドのように、ファイル一覧(ls)、ディレクトリ作成(mkdir)、ファイル作成(newfile)が行えるシェル相当のツールも利用可能です。upyshと呼ばれます。upyshはビルドインモジュールではないので、別途インストールが必要です。
+Pico2W上のFLASH領域はMicroPython用のファイルシステムとして扱えます。Unixのshellコマンドのように、REPL環境において、ファイル一覧(ls)、ディレクトリ作成(mkdir)、ファイル作成(newfile)が行えるシェル相当のツールも利用可能です。upyshと呼ばれます。upyshはビルドインモジュールではないので、別途インストールが必要です。
 shellコマンドを使えるようにするにはupysh (MicroPython Shell)をインストールします。ネットワークが接続済みであれば、mipコマンドでモジュールをインストールできます。<br>
 
 REPLによる操作 (mipを使うにはPico2Wがネットワーク接続されている必要があります)
@@ -88,7 +88,7 @@ Type "help()" for more information.
      2824 upysh2.py
 2,488k free
 ```
-upyshは便利ですが、Thonnyと相性が悪い様で、upyshが利用可能な状態の時、ThonnyのShellコマンドの応答が不安定になります。upyshを使ってファイル操作する場合はThonnyではなくTere Termをお使いください。
+upyshは便利なツールですがThonnyとは相性が悪いようで、upyshをimportしたままにすると、ThonnyのShellコマンドの応答が不安定になります。ファイル操作が必要な時だけupyshをimportし、その時は、ThonnyではなくTere Termをお使いください。
 
 ### 参考資料
 - MicroPython公式ドキュメント；MicroPython のリモート制御: mpremote
