@@ -19,6 +19,36 @@ MicroPythonでカバーできる範囲がC言語よりも低速であること�
 ## 速度改善のアプローチ
 MicroPython公式ドキュメントにも説明がありますが、まずどの部分の速度が問題かを調べる必要があります。C-Python等の場合、プロファイラを使うことができ、処理にかかるる時間を手軽に調査できます。一方MicroPythonにはプロファイラがないので、自分で処理時間を調べる必要があります。処理時間の調査方法として、(1)ソフトウエアの時間測定機能を使う、(2)PinからL/Hの信号を出してオシロで測定する、の２種類あります。処理が何度も連続実行される場合や、他の処理と関連しあっていて同時に測りたい場合は、オシロで測定するのが良いと思います。一方、ソフトウエアの時間測定機能を使う場合、機材が不要で、手軽に調べられるメリットがあります。MicroPythonを使って処理時間測定方法を以下に示します。
 
+#### ２点間を計測する(マイクロ秒オーダ)
+計測開始時、t = time.ticks_us()により開始時刻を記録します。測定終了時、同じように、time.ticks_us()で現在時刻を取得し、time.ticks_diffで差分を計算します。得られた値が、測定開始から測定終了までにかかった時間(マイクロ秒）です。
+```
+start_time = time.ticks_us()
+#  
+#  ここで調査対象の手続きを実行する
+#  
+delta = time.ticks_diff(time.ticks_us(), start_time)
+print(f'処理時間 : {delta :.3f} us')
+```
+実際の例として、LEDを一回点滅させるのにかかる時間を測定します。
+```
+import time
+from machine import Pin
+led = Pin(0, Pin.OUT)
+led.off()
+
+start_time = time.ticks_us()
+
+led.on()
+led.off()
+
+delta = time.ticks_diff(time.ticks_us(), start_time)
+print(f'処理時間 : {delta :.3f} us')
+```
+実行結果は以下の通り、REPLの場合、処理時間 : 38.000 usかかっています。
+```
+処理時間 : 38.000 us
+```
+
 
 ### 参考資料
 - MicroPython公式ドキュメント：MicroPython 性能の最大化
