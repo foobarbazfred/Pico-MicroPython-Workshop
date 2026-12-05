@@ -104,6 +104,7 @@
     - DMAを併用することでデータストリームの高速転送が可能
     - 参考：MEMS MIC(データフォーマットPDM)のデータをロス無しでメモリに取り込む
     - 参考：[MQTTで情報共有する早押し対戦ゲーム](https://github.com/foobarbazfred/mqtt-rendaoh-2025)
+    - 参考：[MEMS MICで犬笛を集音してSWを動かす（試作段階）](https://github.com/foobarbazfred/micropython/blob/main/rp2040-pio/samples/dog-whistle-switch/dog-whistle-switch.py)
   - [PIO命令セット](https://github.com/foobarbazfred/micropython/blob/main/rp2350_pio/instruction_ja.md) 
 - 補講３：地味なマイコンを華やかにする　表示装置、入力装置の工夫
     - [センサデータを視覚的に表示する方法](sup-3-dataviewer.md)
