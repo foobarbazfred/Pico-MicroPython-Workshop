@@ -179,8 +179,9 @@ while True:
 - 逆転：1.5msよりもパルス幅が狭い (1.5ms - 1ms)
   - パルス幅が狭くなるにつれ回転速度が上がります
 
-上記仕様の通り、 連続回転サーボでは、パルス幅により回転の向きと速度が決まります。
-
+上記仕様の通り、 連続回転サーボでは、パルス幅により回転の向きと速度が決まります。連続回転用ドライバも以下にアップしています(上記共通ライブラリに同梱)。
+- 共通ライブラリ file name : mylib.py
+  - [src/lib/mylib.py](src/lib/mylib.py)
 
 ### 参考資料
 - https://micropython-docs-ja.readthedocs.io/ja/latest/esp8266/tutorial/pwm.html#control-a-hobby-servo
