@@ -1,5 +1,5 @@
 # 1-6 MicroPython概要
-
+## MicroPythonの特徴
 - MicroPython特有の注意点を説明　(https://micropython-docs-ja.readthedocs.io/ja/latest/rp2/quickref.html)
   - マイコン専用のモジュール、Pinの取り扱い等 
 - MicroPythonはマイコンを使いこなすためにモジュールが追加されています。周辺I/Oを制御する場合、モジュールを使うことで可能になります
@@ -27,7 +27,7 @@ https://micropython-docs-ja.readthedocs.io/ja/latest/library/machine.html#classe
 
 [CO2センサ活用](3-x-CO2-sensor.md)
 
-#### MicroPython/CircuitPython比較
+## MicroPython/CircuitPython比較
 
 - MicroPythonかCircuitPythonか？
   - CircuitPythonはMicroPythonから派生した言語で、Adafruit社が開発メンテナンスしています<br>[Welcome to CircuitPython!](https://learn.adafruit.com/welcome-to-circuitpython)
