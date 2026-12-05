@@ -18,14 +18,14 @@ https://openweathermap.org/
 
 OpenWeatherでは、地点を指定してAPIを呼び出すことで地点の気象情報を得ることができます。気象情報を取得する以外に、＃＃、＃＃、＃＃等の情報が取得できます。使い方は、まずOpenWeatherのサイトにアカウントを登録し、APIを利用するための鍵を発行します。生成されたAPI鍵を用いて目的に応じたAPIにアクセスします。例えば、地点（緯度、経度）を指定して天気を取得する場合は以下となります。ここでAPI鍵は仮に12345678abcdefg とします
 ```
-https://api.openweathermap.org/data/2.5/weather?lat=35.7388919&lon=139.4607429&appid=12345678abcdefg
+https://api.openweathermap.org/data/2.5/weather?latitude=35.738361&longitude=139.461611&appid=12345678abcdefg
 ```
-lat=35.7388919&lon=139.4607429とは、職業大の正門の位置です
+latitude=35.738361&longitude=139.461611とは、職業大の正門の位置です
 
 例えば、CURLコマンドを使ってアクセスすると以下の情報が得られます。（鍵は置換しています）。&が別の意味で解釈される場合があり、クオート等でURLを囲ってください。
 
 ```
-$ curl  'https://api.openweathermap.org/data/2.5/weather?lat=35.7388919&lon=139.4607429&appid=12345678abcdefg' | jq
+$ curl  'https://api.openweathermap.org/data/2.5/weather?latitude=35.738361&longitude=139.461611&appid=12345678abcdefg' | jq
 
 {
   "coord": {
@@ -79,7 +79,7 @@ C-Pythonで書くと以下となります。
 import requests
 BASE_URL='https://api.openweathermap.org/data/2.5/weather'
 
-LOCATION=(35.7388919, 139.4607429)
+LOCATION=(35.738361, 139.461611)
 API_KEY='12345678abcdefg'            # <<<環境変数から取得すべき
 
 # リクエスト送信
@@ -115,7 +115,7 @@ MicroPython版天気情報取得プログラム
 import urequests
 BASE_URL='https://api.openweathermap.org/data/2.5/weather'
 
-LOCATION=(35.7388919, 139.4607429)
+LOCATION=(35.738361, 139.461611)
 API_KEY='12345678abcdefg'
 
 
@@ -157,8 +157,8 @@ api_keyは研修の際にお伝えします。応答JSONはWeatherAPIの仕様�
 ```
 API_KEY='0123aabbbccc'
 URL='https://287vqq2f1a.execute-api.ap-northeast-1.amazonaws.com/v1/OpenWeatherProxy'
-LAT='35.7'
-LON='139.5'
+LAT='35.738361'
+LON='139.461611'
 
 curl "${URL}?lat=${LAT}&lon=${LON}&api_key=${API_KEY}" 
 ```
@@ -174,7 +174,7 @@ file : [src/4-10-web-api-weather-proxy.py](src/4-10-web-api-weather-proxy.py)
 import urequests
 
 BASE_URL='https://287vqq2f1a.execute-api.ap-northeast-1.amazonaws.com/v1/OpenWeatherProxy'
-LOCATION=(35.7388919, 139.4607429)
+LOCATION=(35.738361, 139.461611)
 API_KEY='0123aabbbccc'    # <<<< set api key
 
 lat, lon = LOCATION
@@ -208,7 +208,7 @@ error: {"error": "Forbidden: Invalid API key"}
 ### その他API（情報を取得できるＡＰＩ）
 - OpenMetro：天気予報WebAPI (職業大の門あたりの気象情報)
    - https://open-meteo.com/
-   - ```curl 'https://api.open-meteo.com/v1/forecast?latitude=35.7385&longitude=139.4609&current=temperature_2m,relative_humidity_2m,wind_speed_10m&timezone=Asia%2FTokyo'```<br>```curl 'https://api.open-meteo.com/v1/forecast?latitude=35.7385&longitude=139.4609&current=temperature_2m,weather_code&timezone=Asia%2FTokyo'```
+   - ```curl 'https://api.open-meteo.com/v1/forecast?latitude=35.738361&longitude=139.461611&current=temperature_2m,relative_humidity_2m,wind_speed_10m&timezone=Asia%2FTokyo'```<br>```curl 'https://api.open-meteo.com/v1/forecast?latitude=35.738361&longitude=139.461611&current=temperature_2m,weather_code&timezone=Asia%2FTokyo'```
 - 地震API
    - https://www.p2pquake.net/develop/json_api_v2/
    - ```curl https://api.p2pquake.net/v2/history```
