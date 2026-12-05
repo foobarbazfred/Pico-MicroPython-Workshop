@@ -20,13 +20,15 @@ NiceGUI + Pythonによる自作dashboardの表示例<br>
 - NiceGUIを用いたdashboard 構築　Pythonソース<br>[dashboard_nicegui.py](src/mqtt_dashboard/dashboard_nicegui.py)
 
 上記ソースは生成AIに自動作成してもらった例です。一部修正を入れています。Raspberry Pi(Linuxが動く版)やWSL内のUbuntuで実行してください。実行に際して、NiceGUIパッケージが必要です。
-```
-python3 -m pip install nicegui
-pip install nicegui paho-mqtt
-```
+
 #### ご参考
 Pythonを使う際は、仮想環境（venv）を作成して仮想環境に切り替えてからインストールされることをお勧めします。
 ```
 python3 -m venv .venv
 source .venv/bin/activate
+```
+パッケージインストール例
+```
+python -m pip install nicegui
+python -m pip install paho-mqtt
 ```
