@@ -48,6 +48,8 @@ https://micropython.org/download/
 ### 参考資料
 - 秋月電子通商、マイコンボード本体リンク
    - https://akizukidenshi.com/catalog/c/cmcuboard/
+-　MicroPython Downloads (MicroPythonが対応しているボード一覧) 
+   - https://micropython.org/download/
 - Seeed Studio XIAO ESP32S3 with MicroPython
   - https://wiki.seeedstudio.com/xiao_esp32s3_with_micropython/
   - https://akizukidenshi.com/goodsaffix/esp32-s3_datasheet_en.pdf
