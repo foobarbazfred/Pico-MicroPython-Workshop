@@ -11,11 +11,11 @@ I2Sを用いてデバイスと接続する場合、I2Sで規定される信号�
 |パラメータ|指定可能な値|
 |--|--|
 |サンプリングレート |8 kHz to 384 kHz |
-|1音のbitサイズ |16bits, 24bits, 32bits |
+|1音のbitサイズ |16bit, 24bit, 32bit |
 |ビットの並び|MSB First  |
 
 （1音のbitサイズとは、LまたはRの片側チェンネル1音を表現するビットサイズ）<br>
-ご参考：CDの音は、44.1KHz/16bitサンプリング
+ご参考：CDの音は、サンプリングレート：44.1KHz、1音のbitサイズ：16bit
 
 I2Sのタイミングチャート(LRCK、BCK、DATA)は以下<br>
 <img src="assets/specification_PCM5100A_I2S_timing_diagram.png" width=80%>
