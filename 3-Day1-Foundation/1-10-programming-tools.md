@@ -22,7 +22,6 @@ MicroPython のリモート制御: mpremote<br>
 https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
 
 #### mpremote コマンド例
-
 RP2のFlash上に実現されているファイルシステム内の/lib配下のファイルを一覧表示
 ```
 $ python3 -m mpremote connect /dev/ttyS17  fs ls :/lib
