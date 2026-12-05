@@ -36,7 +36,8 @@
     - [ボリュームでサーボモータの角度が変わる](2-6-servo-control-by-PWM.md#%E3%83%9C%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%A0%E3%81%AE%E5%9B%9E%E8%BB%A2%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6%E3%82%B5%E3%83%BC%E3%83%9C%E3%83%9B%E3%83%BC%E3%83%B3%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99)
     - [ボリュームで音の周波数が変わる](2-7-beep-by-PWM.md#%E6%BC%94%E7%BF%92%E3%83%9C%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%A0%E9%80%A3%E5%8B%95%E3%81%97%E3%81%A6%E9%9F%B3%E3%81%AE%E5%91%A8%E6%B3%A2%E6%95%B0%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B)
     - 参考：ボリュームとモータドライバでDCモータ制御(紹介のみ)
-  - 発展：[DigitalでAnalogを表現する-> フルカラーLED (NoePixel)を使う](2-9-NeoPixel.md)
+  - 発展：フルカラーLED(NeoPixel）でアナログを表現する
+    - [DigitalでAnalogを表現する-> フルカラーLED (NoePixel)を使う](2-9-NeoPixel.md)
     - ボリュームでNeoPixelの色が変わる
 ### 基礎３：周辺機器との接続方法、デバイス活用
   - マイコンに接続できる周辺機器
@@ -73,7 +74,7 @@
   - [インターネット接続(Wi-Fi接続)  NTP接続](4-2-WiFi-setup.md)
   - WebAPIと接続して情報取得
     - [指定した場所の天気情報を天気予報サイトから取得](4-10-web-API.md)
-    - いろんなWebAPI紹介
+    - [いろんな情報取得用WebAPI](4-10-web-API.md#%E3%81%9D%E3%81%AE%E4%BB%96api%E6%83%85%E5%A0%B1%E3%82%92%E5%8F%96%E5%BE%97%E3%81%A7%E3%81%8D%E3%82%8B%EF%BD%81%EF%BD%90%EF%BD%89)
   - MQTTによるメッセージ送受信
     - [MQTTサービスを使う](4-20-MQTT-service.md)
     - [MQTT メッセージ送信](4-21-MQTT-publish.md)
@@ -113,9 +114,10 @@
       - [Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)
     - 音楽や音声を再生する
       - 参考：音声合成LSIを利用(UART接続で発話できる)
+        - [音声合成LSI 「AquesTalk pico LSI」](https://www.a-quest.com/products/aquestalkpicolsi.html)
       - I2Sによる音再生
         - [DAC(PCM5100A)による音再生(I2S接続)](3-31-sound-player-pcm5100a.md)(基礎４と共通)
-        - 参考：再生したいデータをSDに保存、SDから読み込みながらI2Sバス経由でDACに送信
+        - 参考：再生したいデータをSDに保存、SDから読み込みながらI2Sバス経由でDACに送信(データ形式は非圧縮のRAWデータ(MP3ではなく、WAVやPCM等)) 
       - [DVIでDigitalTVに接続、グラフィック表示](https://github.com/foobarbazfred/micropython/tree/main/rp2350-hstx)
 - 補講４：マイコンとクラウドサービスとの連携
 - 補講５：マイコンでAI技術をどう活用するか
@@ -125,7 +127,10 @@
     - [AIと連携したアプリケーションの開発](sup-5-embedded_ai_ja.md)
       - WebAPIによるCloud上のAIとマイコンを連携させる
       - マイコンにAIを組み込む、Edge AI化（マイコン上で学習済み小型モデルを走らせる）
-      - PC上で画像認識まで行い、MQTT経由でマイコンに伝える
+      - マイコンとAI化されたデバイスを接続する
+        - 画像認識機能を持つAIカメラの活用(HuskyLens等)
+        - [AIカメラを活用したプログラミング教育](https://github.com/TomoniCodeAcademy/AI-Camera) (Lego内のMiroPythonからAIカメラを制御、顔認識やライン抽出機能を活用）
+      - PC上で画像認識まで行い、MQTT経由でマイコンに伝える  (GoogleのMediaPipeを利用)
         - [PCのカメラに向かって手をかざす、手の位置とグーパーを判定してMQTT Publishするサンプルコード](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/4-Day2-Practical/src/hand_gesture.html)
 
 ※README_ja.mdがマスタ
