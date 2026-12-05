@@ -31,7 +31,7 @@ FREENOVE社のStarter Kitでは少し足りないため下記パーツを追加�
 - https://github.com/micropython/micropython-lib
 - https://github.com/adafruit/circuitpython
 - https://micropython-docs-ja.readthedocs.io/ja/latest/library/machine.I2S.html
-- RP2350 Documents Portal
+- Product Information Portal (RP2350)
   - https://pip.raspberrypi.com/categories/1214-rp2350/ 
 - PDF形式ドキュメント
    - Raspberry Pi Pico-series Python SDK（MicroPythonによるプログラミング解説書(Raspberry Pi財団)） 
