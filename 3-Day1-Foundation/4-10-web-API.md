@@ -80,7 +80,11 @@ import requests
 BASE_URL='https://api.openweathermap.org/data/2.5/weather'
 
 LOCATION=(35.738361, 139.461611)
-API_KEY='12345678abcdefg'            # <<<環境変数から取得すべき
+
+# 環境変数 OPENWEATHER_API_KEY から取得（未設定なら None）
+API_KEY = os.environ.get("OPENWEATHER_API_KEY")
+if not API_KEY:
+  raise RuntimeError("環境変数 OPENWEATHER_API_KEY が設定されていません。")
 
 # リクエスト送信
 lat, lon = LOCATION
