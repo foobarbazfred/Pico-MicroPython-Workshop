@@ -60,3 +60,7 @@ BOOTSELの配線図（マイコン・RP2350のQSPI_SS用のピンに接続）
 <img src="assets/circuit_of_bootsel.png" width=600>
 
 
+### 参考資料
+- Raspberry Pi Pico 2 W pico-2-w-schematic
+  - https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008306-DS-1-pico-2-w-schematic.pdf
+ 
