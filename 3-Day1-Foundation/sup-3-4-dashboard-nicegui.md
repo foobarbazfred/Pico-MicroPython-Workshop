@@ -7,13 +7,12 @@ NiceGUI + Pythonによる自作dashboardの表示例<br>
 
 
 ### 自前でIoTダッシュボードを構築する (NiceGUI編)
-- Streamlit, NiceGUI等を使ってIoTダッシュボードを自作
-- Python+NiceGUI(Streamlit)を使ってWebServiceを開発、PCかRPi上でWebServiceを稼働させる
-- NiceGUI/Streamlitの場合Widgetが用意されており、画面構築は比較的容易(VisualProgrammingよりは手間)
-- 自分で実装するので自由度が高い、表示対象データの特性に最適化可能
-- セキュリティ面から、試作したWebServiceをインターネット上で公開するのは不可
-- ローカルネットワーク環境からの利用に留めるべき
-- IoTプロトタイプ試作の学習に向くと思います
+- Streamlit, NiceGUI等を使ってIoTダッシュボードが自作できます。
+- Python+NiceGUI(Streamlit)を使ってWebServiceを試作し、PCかRPi上でWebServiceを稼働させます。
+- NiceGUI/Streamlitの場合Widgetが用意されており、画面構築は比較的容易です。(VisualProgrammingよりは手間)
+- 自分で実装するので自由度が高く、表示対象データの特性にグラフを最適化することができます。
+- セキュリティの観点から、試作したWebServiceをインターネット上で公開するのは不可です。同一ネットワーク内（ローカルネットワーク）からの利用に留めるべきと思います。
+- IoTプロトタイプ試作の学習に向きます。理由配下
    - センサ→マイコン(RP2W)→MQTTブローカ→IoTダッシュボード自作(onPC/RPi)というIoTシステムの試作を通してシステム設計開発を学べる
 
 
