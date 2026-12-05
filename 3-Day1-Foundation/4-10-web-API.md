@@ -206,9 +206,9 @@ error: {"error": "Forbidden: Invalid API key"}
 緯度経度はGoogleMap等を使うと正確な値を入手できます。調べたい地点の緯度経度を指定すると、WebAPIにより現在の天気が取得できます。
 
 ### その他API（情報を取得できるＡＰＩ）
-- OpenMetro：天気予報WebAPI
+- OpenMetro：天気予報WebAPI (職業大の門あたりの気象情報)
    - https://open-meteo.com/
-   - ```curl https:// ```
+   - ```curl 'https://api.open-meteo.com/v1/forecast?latitude=35.7385&longitude=139.4609&current=temperature_2m,relative_humidity_2m,wind_speed_10m&timezone=Asia%2FTokyo'```<br>```curl 'https://api.open-meteo.com/v1/forecast?latitude=35.7385&longitude=139.4609&current=temperature_2m,weather_code&timezone=Asia%2FTokyo'```
 - 地震API
    - https://www.p2pquake.net/develop/json_api_v2/
    - ```curl https://api.p2pquake.net/v2/history```
