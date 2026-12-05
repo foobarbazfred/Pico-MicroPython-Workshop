@@ -47,8 +47,9 @@ Python版BME280用のドライバはGitHubにありますか？
 
 ### 参考文献
 - センサ活用を詳しく解説した本
-  - 実用センサ&回路大事典<br>
-https://cc.cqpub.co.jp/lib/system/doclib_item/1376<br>
-  - Interface 2025年 8月号　IoTセンサ図鑑[2025年版]<br>
-https://interface.cqpub.co.jp/magazine/202508/<br>
-Raspberry Pi PicoとMicroPythonの組み合わせでセンサを使う方法を説明(サンプルコードと活用事例)<br>
+  - 実用センサ&回路大事典
+    - https://cc.cqpub.co.jp/lib/system/doclib_item/1376<br>
+  - Interface 2025年 8月号　IoTセンサ図鑑[2025年版]<br>Raspberry Pi PicoとMicroPythonの組み合わせでセンサを使う方法を説明(サンプルコードと活用事例)
+    - https://interface.cqpub.co.jp/magazine/202508/
+  - 上記記事のセンサ用ドライバ
+    - https://github.com/foobarbazfred/micropython/blob/main/sensors/README_ja.md
