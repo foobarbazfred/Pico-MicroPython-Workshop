@@ -88,3 +88,8 @@ while True:
 ### 演習：ボリュームの値によって、光る位置（LED)を変える
 
 ### 演習：ボリュームの値によって、色合いを変える
+
+
+#### 参考資料
+- MicroPython 公式ドキュメント：NeoPixel
+  - https://micropython-docs-ja.readthedocs.io/ja/latest/esp8266/tutorial/neopixel.html#controlling-neopixels
