@@ -125,6 +125,8 @@
     - [AIと連携したアプリケーションの開発](sup-5-embedded_ai_ja.md)
       - WebAPIによるCloud上のAIとマイコンを連携させる
       - マイコンにAIを組み込む、Edge AI化（マイコン上で学習済み小型モデルを走らせる）
+      - マイコンとAI化されたデバイスを接続する
+        - 画像認識機能を持つAIカメラの活用(HuskyLens等) 
       - PC上で画像認識まで行い、MQTT経由でマイコンに伝える
         - [PCのカメラに向かって手をかざす、手の位置とグーパーを判定してMQTT Publishするサンプルコード](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/4-Day2-Practical/src/hand_gesture.html)
 
