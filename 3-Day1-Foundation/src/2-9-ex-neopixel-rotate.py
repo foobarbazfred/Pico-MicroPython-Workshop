@@ -1,6 +1,7 @@
 #
 # file: 2-9-ex-neopixel-rotate.py
 # 機能：8個のNeoPixelの点灯位置を順番に切り替え、光が回転するように見せるサンプル
+# 補足：MicroPythonの組み込みモジュール(neopixel)は使わず、###を使っています。
 #
 import time
 from machine import Pin
