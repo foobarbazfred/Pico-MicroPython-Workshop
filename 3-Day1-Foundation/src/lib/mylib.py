@@ -20,7 +20,7 @@ def servo_rotate_horn(servo, degree):
     servo.duty_u16(int(target_pulse_width /MAX_PULSE_WIDTH * MAX_VALUE))
 
 #
-# function for 
+# function for controlling continuous rotation servo
 #
 CONT_SERVO_STOP = 1.5  # stop rotate 1.5ms 
 CONT_SERVO_PULSE_OFFSET_MAX = 0.5 # pulse width: 1.0ms - 1.5ms(stop) - 2.0ms
