@@ -25,7 +25,7 @@ python3 -m pip install nicegui
 pip install nicegui paho-mqtt
 ```
 #### ご参考
-仮想環境（venv）を作成して仮想環境に切り替えてからインストールするのが基本です。
+Pythonを使う際は、仮想環境（venv）を作成して仮想環境に切り替えてからインストールされることをお勧めします。
 ```
 python3 -m venv .venv
 source .venv/bin/activate
