@@ -139,11 +139,11 @@ else:
 ```
 実行結果は以下です
 ```
-city: Kodaira
-weather: 晴天
-temp: 13.15 C
-hum: 53 %
-wind: 3.09 m/s
+city: 東村山市
+weather: 曇りがち
+temp: 10.88 C
+hum: 68 %
+wind: 2.57 m/s
 ```
 APIの呼び出し時、lang=jaと設定しているので晴天と漢字で返却されています。サービス利用規約に基づき、APIキーは他人と共用できないので、皆さんがWeatherAPIを呼び出す際は、各自でAPIキーを取得してAPIを呼び出してください。
 
@@ -198,10 +198,10 @@ else:
 Pico2Wで実行した結果は以下です
 ```
 city: Higashimurayama
-weather: clear sky
-temp: 12.88 C
-hum: 54 %
-wind: 3.09 m/s
+weather: broken clouds
+temp: 10.88 C
+hum: 68 %
+wind: 2.57 m/s
 ```
 API KEYが正しくない場合は以下のメッセージが表示されます。
 ```
