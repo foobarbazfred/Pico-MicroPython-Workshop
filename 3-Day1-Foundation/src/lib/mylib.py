@@ -35,7 +35,7 @@ def servo_spin(servo, speed, is_reverse=False):
         pulse_offset = 0
     else:
         pulse_offset = CONT_SERVO_PULSE_OFFSET_BASE + (CONT_SERVO_PULSE_OFFSET_MAX - CONT_SERVO_PULSE_OFFSET_BASE) * speed / 0xff
-    if set_reverse:
+    if is_reverse:
        pulse_width = CONT_SERVO_STOP + pulse_offset
     else:
        pulse_width = CONT_SERVO_STOP - pulse_offset 
