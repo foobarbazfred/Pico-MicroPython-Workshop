@@ -2,6 +2,7 @@
 # file: 2-9-ex-neopixel-rotate.py
 # 機能：8個のNeoPixelの点灯位置を順番に切り替え、光が回転するように見せるサンプル
 # 補足：MicroPythonの組み込みモジュール(neopixel)は使わず、freenove社提供のモジュール(neopixel)を使っています。
+#       https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/neopixel.py
 #
 import time
 from machine import Pin
