@@ -116,7 +116,7 @@
         - [音声合成LSI 「AquesTalk pico LSI」](https://www.a-quest.com/products/aquestalkpicolsi.html)
       - I2Sによる音再生
         - [DAC(PCM5100A)による音再生(I2S接続)](3-31-sound-player-pcm5100a.md)(基礎４と共通)
-        - 参考：再生したいデータをSDに保存、SDから読み込みながらI2Sバス経由でDACに送信
+        - 参考：再生したいデータをSDに保存、SDから読み込みながらI2Sバス経由でDACに送信(データ形式は非圧縮のRAWデータ(MP3ではなく、WAVやPCM等)) 
       - [DVIでDigitalTVに接続、グラフィック表示](https://github.com/foobarbazfred/micropython/tree/main/rp2350-hstx)
 - 補講４：マイコンとクラウドサービスとの連携
 - 補講５：マイコンでAI技術をどう活用するか
