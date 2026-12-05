@@ -22,6 +22,10 @@ def servo_rotate_horn(servo, degree):
 #
 # function for controlling continuous rotation servo
 #
+#   servo... instance of PWM
+#   speed... rotate speed (0x00 - 0xFF) 0x00 : stop servo ratation
+#   is_reverse ...  specify reverse or not
+#
 CONT_SERVO_STOP = 1.5  # stop rotate 1.5ms 
 CONT_SERVO_PULSE_OFFSET_MAX = 0.5 # pulse width: 1.0ms - 1.5ms(stop) - 2.0ms
 CONT_SERVO_PULSE_OFFSET_BASE = 0.06  # rotate start shreshold 0.06ms
@@ -42,3 +46,11 @@ def servo_spin(servo, speed, is_reverse=False):
     servo.freq(PWM_FREQ_SERVO)
     max_pulse_width = 1000 / PWM_FREQ_SERVO
     servo.duty_u16(int(pulse_width / max_pulse_width * MAX_VALUE))
+
+
+# example
+# from machine import PWM
+# from machine import Pin
+# servo = PWM(Pin(17), freq=50)
+# servo_spin(servo, 0x20)  # start to spin
+# servo_spin(servo, 0x00)  # top
