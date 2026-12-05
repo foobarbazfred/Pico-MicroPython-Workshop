@@ -12,7 +12,7 @@ NiceGUI + Pythonによる自作dashboardの表示例<br>
 - NiceGUI/Streamlitの場合Widgetが用意されており、画面構築は比較的容易です。(VisualProgrammingよりは手間)
 - 自分で実装するので自由度が高く、表示対象データの特性にグラフを最適化することができます。
 - セキュリティの観点から、試作したWebServiceをインターネット上で公開するのは不可です。同一ネットワーク内（ローカルネットワーク）からの利用に留めるべきと思います。
-- IoTプロトタイプ試作の学習に向きます。理由配下
+- IoTプロトタイプ試作の学習に向きます。理由は以下
    - センサ→マイコン(RP2W)→MQTTブローカ→IoTダッシュボード自作(onPC/RPi)というIoTシステムの試作を通してシステム設計開発を学べる
 
 
@@ -20,3 +20,13 @@ NiceGUI + Pythonによる自作dashboardの表示例<br>
 - NiceGUIを用いたdashboard 構築　Pythonソース<br>[dashboard_nicegui.py](src/mqtt_dashboard/dashboard_nicegui.py)
 
 上記ソースは生成AIに自動作成してもらった例です。一部修正を入れています。Raspberry Pi(Linuxが動く版)やWSL内のUbuntuで実行してください。実行に際して、NiceGUIパッケージが必要です。
+```
+python3 -m pip install nicegui
+pip install nicegui paho-mqtt
+```
+#### ご参考
+仮想環境（venv）を作成して仮想環境に切り替えてからインストールするのが基本です。
+```
+python3 -m venv .venv
+source .venv/bin/activate
+```
