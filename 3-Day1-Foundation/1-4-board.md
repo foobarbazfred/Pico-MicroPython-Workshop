@@ -52,6 +52,8 @@ https://micropython.org/download/
    - https://circuitpython.org/downloads
 - 秋月電子通商、マイコンボード本体リンク
    - https://akizukidenshi.com/catalog/c/cmcuboard/
+- SwitchScience、マイコンボードリンク
+   - https://www.switch-science.com/collections/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%89
 - Seeed Studio XIAO ESP32S3 with MicroPython
   - https://wiki.seeedstudio.com/xiao_esp32s3_with_micropython/
   - https://akizukidenshi.com/goodsaffix/esp32-s3_datasheet_en.pdf
