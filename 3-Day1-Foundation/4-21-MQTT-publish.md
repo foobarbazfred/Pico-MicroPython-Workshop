@@ -79,7 +79,7 @@ while True:
 file : [src/mqtt_dashboard/dashboard.html](src/mqtt_dashboard/dashboard.html)<br>
 
 上記HTMLファイルをブラウザで表示すると、JavaScriptが実行され、MQTT Clientとして動作します。トピックとして、handson/sensor/volume/user001  ～　handson/sensor/volume/user016をサブスクライブしています。<img src="assets/mqtt_dashboard.png" width=600><br>
-補足：このコードはCopilotに依頼して生成したままです。(JS苦手なので生成AIに丸投げで自分では何も加工していません)<br>改めて読み直すと、Topicsの上位階層でサブスクライブした方が良いのではと思いました。
+補足：このコードはCopilotに依頼して生成されたものです(JS苦手なので生成AIに丸投げで自分では何も加工していません)。<br>改めて読み直すと、Topicsの上位階層でサブスクライブした方が良いのではと思いました。
 
 
 ### 参考資料
