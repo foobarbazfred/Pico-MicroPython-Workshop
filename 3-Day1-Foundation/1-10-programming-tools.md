@@ -17,9 +17,8 @@ MicroPythonのプログラミング方法として以下2種類挙げられま�
 <img src="assets/screen_thonny_chk_firm.png" width=600>
 
 ### IDE（その２）： VSCodeとMicroPico Extensionの組み合わせ
-VSCodeに対して、MicroPython用の拡張機能MicroPicoを組み合わせることで、VSCodeでコード作成、マイコンボードにプログラムを転送して実行することができます。Copilotと共同開発したり、Git上のレポジトリと連携してコード作成する場合、VSCode+MicroPico Extensionの組み合わせで開発するのが良いと思われます。<br>
-<img src="assets/screen_thonny_chk_firm.png" width=600>
-
+VSCodeに対して、MicroPython用の拡張機能MicroPicoを組み合わせることで、VSCodeでコード作成、マイコンボードにプログラムを転送して実行することができます。Copilotと共同開発したり、Git上のレポジトリと連携してコード作成する場合、VSCodeとMicroPico Extensionの組み合わせで開発するのが良いと思われます。<br>
+<img src="assets/vscode_micropico_run.png" width=600>
 
 ### メンテナンスツール(CLI)： mpremote
 複数のファイルのバックアップや更新作業を行いたい時、IDE等で１ファイルずつマイコンとの間でバックアップ、更新を行うのは手間がかかります。このような場合、メンテナンスツールを使うと、作業が自動化できます。
