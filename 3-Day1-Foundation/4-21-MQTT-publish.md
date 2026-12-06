@@ -13,7 +13,7 @@
 - 接続先ブローカ：broker.emqx.io
 - ポート番号：1883
 - TOPICS： handson/sensor/volume/user<user_ID>     #   <user_id>  := 受講者ID（001-016) (上位0埋め3桁数字)
-- message: {"value" : ＜value＞ }               # ＜value＞ := 0 - 100　(上位0埋めなし、任意の桁数)
+- message: {"value" : ＜value＞ }               # ＜value＞ := 0 - 99　(上位0埋めなし、任意の数字)
 
 1秒おきにMQTTブローカにメッセージを送信する例です。メッセージのデータ形式はJSONです
 
@@ -60,7 +60,7 @@ except OSError as e:
 # loop
 #
 while True:
-   value = random.randint(1, 100)  # random number 1-100
+   value = random.randint(0, 99)  # random number 0-99
    msg = json.dumps({"value": value})
    print('send message %s on topic %s' % (msg, TOPIC))
    client.publish(TOPIC, msg, qos=0)
