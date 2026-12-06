@@ -11,9 +11,9 @@
 |パターン３：MQTT ブローカを介した情報発信(Publish)|<img src="assets/design_ptn_03_pub.png" width=500><br>(図の矢印はデータ(情報)が流れる方向を示しています)|・MQTT ブローカを介することで、遠隔地のクライアントとメッセージ送受信可能<br>・MQTT Clientによるデータ表示<br>・JSによるデータビューア(手作り)|
 |パターン３：MQTT ブローカを介した情報受信(Subscribe)|<img src="assets/design_ptn_03_sub.png" width=500><br>(図の矢印はデータ(情報)が流れる方向を示しています)|・MQTT ブローカを介することで、遠隔地のメンバとメッセージ送受信可能<br>・マイコン側がMQTT Subscribeすることで遠隔からのメッセージを受信し、遠隔からマイコン配下のデバイスを制御可能|
 |パターン４：IoT プラットフォームによるデータ蓄積、演算、判断|<img src="assets/archi_type_04.png" width=500><br>(図の矢印はデータ(情報)が流れる方向を示しています)|・IoT プラットフォームを契約してデータ蓄積、一覧化、演算、判断が可能<br>・IoT プラットフォームによりアカウント管理可能|
-|パターン５：インターネット上のWebService(WebAPI)と連携、サービスを利用して情報を取得する(HTTP GET)|<img src="assets/archi_type_05_get.png" width=500>|・マイコン側がWebClientとなりインターネット上のWebAPIと接続<br>・WebAPIから情報を取得、または、マイコン側から情報を送信<br>・WebAPIを活用することでマイコンの機能を補完できる|
-|パターン５：インターネット上のWebService(WebAPI)と連携、サービスを利用して情報を提供する(HTTP POST)|<img src="assets/archi_type_05_post.png" width=500>|・マイコン側がWebClientとなりインターネット上のWebAPIと接続<br>・マイコン側からWebAPIに情報を送信<br>・WebAPIを活用することでマイコンの機能を補完できる|
-|パターン６：Webサーバ機能を持つマイコン|<img src="assets/archi_type_06.png" width=500><br>注：この図の矢印はネットワークの接続方向を示しています|・Webサーバによりブラウザから閲覧可能<br>・同一LAN内から複数メンバが出力結果参照可<br>・努力次第でグラフ化可能(手作り)<br>・努力次第でブラウザからマイコン配下の機器制御可能(手作り)|
+|パターン５：インターネット上のWebService(WebAPI)と連携、サービスを利用して情報を取得する(HTTP GET)|<img src="assets/design_ptn_05_get.png" width=500>|・マイコン側がWebClientとなりインターネット上のWebAPIと接続<br>・WebAPIから情報を取得、または、マイコン側から情報を送信<br>・WebAPIを活用することでマイコンの機能を補完できる|
+|パターン５：インターネット上のWebService(WebAPI)と連携、サービスを利用して情報を提供する(HTTP POST)|<img src="assets/design_ptn_05_post.png" width=500>|・マイコン側がWebClientとなりインターネット上のWebAPIと接続<br>・マイコン側からWebAPIに情報を送信<br>・WebAPIを活用することでマイコンの機能を補完できる|
+|パターン６：Webサーバ機能を持つマイコン|<img src="assets/design_ptn_06.png" width=500><br>注：この図の矢印はネットワークの接続方向を示しています|・Webサーバによりブラウザから閲覧可能<br>・同一LAN内から複数メンバが出力結果参照可<br>・努力次第でグラフ化可能(手作り)<br>・努力次第でブラウザからマイコン配下の機器制御可能(手作り)|
 
 ### パターン１：マイコンとセンサ、表示装置だけで実現
 - 構造：ネットワーク接続なし、スタンドアロンで動作させる
