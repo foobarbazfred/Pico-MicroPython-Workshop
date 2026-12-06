@@ -8,15 +8,20 @@ MicroPythonのプログラミング方法として以下2種類挙げられま�
 (1)REPLによる評価を中心とするのは、新しいセンサを使ってみる、ドライバを試作するといった試行錯誤を行う場合に有効です。
 (2)IDEによるソースコード開発は、規模の大きいソフトウェアを開発する場合に適しています。
 
-### ターミナルソフト、TeraTerm
+### ターミナルソフト：TeraTerm
 (1)のREPL中心の操作としてよく使われるのはTera Term等のターミナルソフトです。Raspberry Piの環境にupysh.pyを入れておけば、Unix環境でshellを使う感覚でREPL環境で対話的にファイル操作や作成が可能になります。<br>
 <img src="assets/screen_tera_term.png" width=600>
 
-### IDE, Thonny
+### IDE（その１）： Thonny
 (2)のソースコード試作中心の場合、よく使われるのはThonnyと思います。Thonnyは統合開発環境であり、コーディング以外にMicroPythonからの出力を表示し、さらに、グラフ化機能も実装されています。<br>
 <img src="assets/screen_thonny_chk_firm.png" width=600>
 
-### メンテナンスツール(CLI) mpremote
+### IDE（その２）： VSCodeとMicroPico Extensionの組み合わせ
+VSCodeに対して、MicroPython用の拡張機能MicroPicoを組み合わせることで、VSCodeでコード作成、マイコンボードにプログラムを転送して実行することができます。Copilotと共同開発したり、Git上のレポジトリと連携してコード作成する場合、VSCode+MicroPico Extensionの組み合わせで開発するのが良いと思われます。<br>
+<img src="assets/screen_thonny_chk_firm.png" width=600>
+
+
+### メンテナンスツール(CLI)： mpremote
 複数のファイルのバックアップや更新作業を行いたい時、IDE等で１ファイルずつマイコンとの間でバックアップ、更新を行うのは手間がかかります。このような場合、メンテナンスツールを使うと、作業が自動化できます。
 MicroPython のリモート制御: mpremote<br>
 https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
@@ -91,6 +96,10 @@ Type "help()" for more information.
 upyshは便利なツールですがThonnyとは相性が悪いようで、upyshをimportしたままにすると、ThonnyのShellコマンドの応答が不安定になります。ファイル操作が必要な時だけupyshをimportし、その時は、ThonnyではなくTere Termをお使いください。
 
 ### 参考資料
+- Thonny; Python IDE for beginners
+  - https://thonny.org/ 
+- MicroPico Visual Studio Code Extension (aka Pico-W-Go)
+  - https://marketplace.visualstudio.com/items?itemName=paulober.pico-w-go
 - MicroPython公式ドキュメント；MicroPython のリモート制御: mpremote
   - https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
 - MicroPython libraries 
