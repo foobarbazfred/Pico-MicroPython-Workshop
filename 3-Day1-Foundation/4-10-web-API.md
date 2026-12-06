@@ -9,6 +9,7 @@ Internet上にはいろんなWebAPIが存在し、いろんなサービスを提
 |パターン名|構成図|特徴|
 |--|--|--|
 |パターン５：インターネット上のWebService(WebAPI)と連携、サービスを利用して情報を取得する(HTTP GET)|<img src="assets/design_ptn_05_get.png" width=500>|・マイコン側がWebClientとなりインターネット上のWebAPIと接続<br>・WebAPIから情報を取得<br>・WebAPIを活用することでマイコンの機能を補完できる|
+
 [パターン一覧](4-1-design-pattern.md#%EF%BC%96%E7%A8%AE%E9%A1%9E%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E3%81%A8%E7%89%B9%E5%BE%B4)
 
 ## WebAPIの例；openweather
