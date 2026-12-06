@@ -29,7 +29,7 @@ client.connect(BROKER, PORT, 60)
 try:
     while True:
         value = random.randint(1, 100)  # 1〜100の乱数
-        id = random.randint(1,16)
+        id = random.randint(1,10)  # 1-10の乱数
         topic = TOPIC_BASE + f"{id:03d}"
         payload = json.dumps({"value": value})
         client.publish(topic, payload)
