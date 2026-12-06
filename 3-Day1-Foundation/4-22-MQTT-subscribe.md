@@ -1,4 +1,4 @@
-# 4-21 MQTTメッセージを購読(subscribe)
+# 4-22 MQTTメッセージを購読(subscribe)
 
 ## デザインパターン；３
 
