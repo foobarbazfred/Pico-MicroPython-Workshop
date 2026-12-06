@@ -76,7 +76,7 @@ while True:
 ```
 メッセージの発行者は、「4-20 MQTTメッセージを発行(Publish)」のプログラムを想定しています。
 Pythonが実行できるPCからDummyでメッセージを発行することも可能です。
-- 疑似クライアントソフト： [/src/mqtt_dashboard/client_sample_pc.py](/src/mqtt_dashboard/client_sample_pc.py)
+- 疑似クライアントソフト： [src/mqtt_dashboard/client_sample_pc.py](src/mqtt_dashboard/client_sample_pc.py)
 
 #### 補足説明
 1. ワイルドカードを指定したトピック名
