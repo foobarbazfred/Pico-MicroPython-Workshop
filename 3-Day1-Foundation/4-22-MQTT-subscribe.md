@@ -16,6 +16,8 @@
 - message: {"value" : ＜value＞ }    # ＜value＞ := 0 - 100　(上位0埋めなし、任意の桁数)
 
 MQTTブローカから不定期に送られてくるメッセージを受信する例です。メッセージのデータ形式はJSONです。メッセージの発行者は、「4-20 MQTTメッセージを発行(Publish)」のプログラムを想定しています。
+Pythonが実行できるPCからDummyでメッセージを発行することも可能です。
+- 疑似クライアントソフト： [/src/mqtt_dashboard/client_sample_pc.py](/src/mqtt_dashboard/client_sample_pc.py)
 
 file : [src/4-22-f-MQTT-subscribe.py](src/4-22-f-MQTT-subscribe.py)
 ```
