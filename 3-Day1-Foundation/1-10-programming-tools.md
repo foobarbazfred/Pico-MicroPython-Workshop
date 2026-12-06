@@ -96,6 +96,10 @@ Type "help()" for more information.
 upyshは便利なツールですがThonnyとは相性が悪いようで、upyshをimportしたままにすると、ThonnyのShellコマンドの応答が不安定になります。ファイル操作が必要な時だけupyshをimportし、その時は、ThonnyではなくTere Termをお使いください。
 
 ### 参考資料
+- Thonny; Python IDE for beginners
+  - https://thonny.org/ 
+- MicroPico Visual Studio Code Extension (aka Pico-W-Go)
+  - https://marketplace.visualstudio.com/items?itemName=paulober.pico-w-go
 - MicroPython公式ドキュメント；MicroPython のリモート制御: mpremote
   - https://micropython-docs-ja.readthedocs.io/ja/latest/reference/mpremote.html#micropython-remote-control-mpremote
 - MicroPython libraries 
