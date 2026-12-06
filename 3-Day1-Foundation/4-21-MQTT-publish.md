@@ -74,7 +74,7 @@ while True:
 # end of source
 #
 ```
-本当に送信できているのか？を確認するためのIoTダッシュボードのサンプルは以下です。PCのブラウザを使ってHTMLファイルをダウンロードしてブラウザで開いてください。
+正しくメッセージが発行できているのか？簡易IoTダッシュボードで確認します。簡易IoTダッシュボードはHTMLとJavaScriptで作成されています。コードは以下です。HTMLファイル(dashboard.html)をダウンロードしてPCのブラウザで開いてください。
 
 file : [src/mqtt_dashboard/dashboard.html](src/mqtt_dashboard/dashboard.html)<br>
 
