@@ -99,11 +99,13 @@
   - PIO(Programming IO Interface)とは何か、目的、用途
   - [内部構造](https://github.com/foobarbazfred/micropython/blob/main/rp2350_pio/README_ja.md)
   - [PIO学習パス](https://github.com/foobarbazfred/learn-rp2350-pio/blob/main/how_to_learn_pio_ja.md)
+  - [PIOサンプルコード集](https://github.com/foobarbazfred/micropython/blob/main/rp2350-pio/samples/README_ja.md)
   - 使い方
     - [簡単なLチカ、SW入力](https://github.com/foobarbazfred/learn-rp2350-pio)
     - DMAを併用することでデータストリームの高速転送が可能
     - 参考：MEMS MIC(データフォーマットPDM)のデータをロス無しでメモリに取り込む
     - 参考：[MQTTで情報共有する早押し対戦ゲーム](https://github.com/foobarbazfred/mqtt-rendaoh-2025)
+    - 参考：[MEMS MICで犬笛を集音してSWを動かす（試作段階）](https://github.com/foobarbazfred/micropython/blob/main/rp2040-pio/samples/dog-whistle-switch/dog-whistle-switch.py)
   - [PIO命令セット](https://github.com/foobarbazfred/micropython/blob/main/rp2350_pio/instruction_ja.md) 
 - 補講３：地味なマイコンを華やかにする　表示装置、入力装置の工夫
     - [センサデータを視覚的に表示する方法](sup-3-dataviewer.md)
@@ -113,11 +115,11 @@
       - [Python+NiceGUIによるオリジナルダッシュボード](sup-3-4-dashboard-nicegui.md)
       - [Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)
     - 音楽や音声を再生する
-      - 参考：音声合成LSIを利用(UART接続で発話できる)
-        - [音声合成LSI 「AquesTalk pico LSI」](https://www.a-quest.com/products/aquestalkpicolsi.html)
-      - I2Sによる音再生
-        - [DAC(PCM5100A)による音再生(I2S接続)](3-31-sound-player-pcm5100a.md)(基礎４と共通)
-        - 参考：再生したいデータをSDに保存、SDから読み込みながらI2Sバス経由でDACに送信(データ形式は非圧縮のRAWデータ(MP3ではなく、WAVやPCM等)) 
+      - 音声合成LSIを利用(UART接続で発話できる)
+        - 参考：[音声合成LSI；「AquesTalk pico LSI」による発話](https://github.com/foobarbazfred/micropython/blob/main/sound/voice-synth-atp3012/README.md)
+      - I2Sによる音声再生
+        - [DAC(PCM5100A)による音声再生(I2S接続)](3-31-sound-player-pcm5100a.md)(基礎４と共通)
+        - 参考：再生したい音声データをSDに保存、SDから読み込みながらI2Sバス経由でDACに送信(データ形式は非圧縮のRAWデータ(MP3ではなく、WAVやPCM等)) 
       - [DVIでDigitalTVに接続、グラフィック表示](https://github.com/foobarbazfred/micropython/tree/main/rp2350-hstx)
 - 補講４：マイコンとクラウドサービスとの連携
 - 補講５：マイコンでAI技術をどう活用するか
