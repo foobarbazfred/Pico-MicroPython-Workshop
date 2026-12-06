@@ -54,6 +54,9 @@
   - 構築手順は以下のドキュメントをご参照ください
     - [ThingsBoardによるIoT プラットフォーム実装](sup-3-1-dashboard-thigsboard.md) 
 
+## IoT PFの代替手段
+IoT PFは高機能な反面、大半が有償サービスです。もう少し手軽にIoT ダッシュボードを実現する方法を紹介します。
+
 ### ローカルＰＣ上にIoTダッシュボードを構築する
 - Node-REDが提供する Dashboard機能を使う
   - PCかRPi上でNode-REDを稼働させ、Dashboard機能を使ってIoT ダッシュボードを構築する
