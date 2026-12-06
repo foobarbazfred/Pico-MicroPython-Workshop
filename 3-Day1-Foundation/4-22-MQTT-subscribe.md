@@ -13,7 +13,7 @@
 - 接続先ブローカ：broker.emqx.io
 - ポート番号：1883
 - TOPICS： handson/sensor/volume/user<user_id>     #  <user_id> := 1-10  
-- message: {"value" : ＜value＞ }    # ＜value＞ := 0 - 99　(上位0埋めなし、任意の桁数)
+- messageフォーマット： {"value" : ＜value＞ }    # ＜value＞ := 0 - 99　(上位0埋めなし、任意の桁数)
 
 MQTTブローカから不定期に送られてくるメッセージを受信する例です。メッセージのデータ形式はJSONです。
 
