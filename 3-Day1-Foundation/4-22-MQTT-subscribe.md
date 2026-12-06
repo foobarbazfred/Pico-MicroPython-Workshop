@@ -15,7 +15,7 @@
 - TOPICS： handson/sensor/volume     #  
 - message: {"value" : ＜value＞ }    # ＜value＞ := 0 - 100　(上位0埋めなし、任意の桁数)
 
-MQTTブローカから不定期に送られてくるメッセージを受信する例です。メッセージのデータ形式はJSONです
+MQTTブローカから不定期に送られてくるメッセージを受信する例です。メッセージのデータ形式はJSONです。メッセージの発行者は、「4-20 MQTTメッセージを発行(Publish)」のプログラムを想定しています。
 
 file : [src/4-22-f-MQTT-subscribe.py](src/4-22-f-MQTT-subscribe.py)
 ```
