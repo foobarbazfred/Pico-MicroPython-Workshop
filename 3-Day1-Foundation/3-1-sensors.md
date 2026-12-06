@@ -41,9 +41,10 @@ Python版BME280用のドライバはGitHubにありますか？
 
 ## 入手可能なセンサ（I2C接続、SPI接続できるセンサ）
 
-[秋月；センサ+I2Cで検索](https://akizukidenshi.com/catalog/goods/search.aspx?keyword=&ct=0605&goods=&number=&name=&min_price=&max_price=&yy_min_releasedt=&mm_min_releasedt=&dd_min_releasedt=&yy_max_releasedt=&mm_max_releasedt=&dd_max_releasedt=&last_sdt=&gt=&goods_specification=%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%EF%BC%9AI2C&seq=gn&maker_name=&search=%E6%A4%9C%E7%B4%A2%E3%81%99%E3%82%8B&variation=)<br>
-[秋月；センサ+SPIで検索](https://akizukidenshi.com/catalog/goods/search.aspx?keyword=&ct=0605&goods=&number=&name=&min_price=&max_price=&yy_min_releasedt=&mm_min_releasedt=&dd_min_releasedt=&yy_max_releasedt=&mm_max_releasedt=&dd_max_releasedt=&last_sdt=&gt=&goods_specification=%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%EF%BC%9ASPI&seq=gn&maker_name=&search=%E6%A4%9C%E7%B4%A2%E3%81%99%E3%82%8B&variation=)<br>
-[Adafruit社；センサ一覧](https://www.adafruit.com/category/35?srsltid=AfmBOopckPgLodnKvVW4jFYxSvkfkuLSZ2BhRSSDlvlPjNsN7y5mui_a)
+- [秋月；センサ+I2Cで検索](https://akizukidenshi.com/catalog/goods/search.aspx?keyword=&ct=0605&goods=&number=&name=&min_price=&max_price=&yy_min_releasedt=&mm_min_releasedt=&dd_min_releasedt=&yy_max_releasedt=&mm_max_releasedt=&dd_max_releasedt=&last_sdt=&gt=&goods_specification=%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%EF%BC%9AI2C&seq=gn&maker_name=&search=%E6%A4%9C%E7%B4%A2%E3%81%99%E3%82%8B&variation=)<br>
+- [秋月；センサ+SPIで検索](https://akizukidenshi.com/catalog/goods/search.aspx?keyword=&ct=0605&goods=&number=&name=&min_price=&max_price=&yy_min_releasedt=&mm_min_releasedt=&dd_min_releasedt=&yy_max_releasedt=&mm_max_releasedt=&dd_max_releasedt=&last_sdt=&gt=&goods_specification=%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%EF%BC%9ASPI&seq=gn&maker_name=&search=%E6%A4%9C%E7%B4%A2%E3%81%99%E3%82%8B&variation=)<br>
+- [Adafruit社；センサ一覧](https://www.adafruit.com/category/35?srsltid=AfmBOopckPgLodnKvVW4jFYxSvkfkuLSZ2BhRSSDlvlPjNsN7y5mui_a)
+- [スイッチサイエンス社；センサ一覧](https://www.switch-science.com/collections/%E3%82%BB%E3%83%B3%E3%82%B5)
 
 ### 参考文献
 - センサ活用を詳しく解説した本
