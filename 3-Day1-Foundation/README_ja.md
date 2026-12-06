@@ -116,7 +116,7 @@
       - [Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)
     - 音楽や音声を再生する
       - 参考：音声合成LSIを利用(UART接続で発話できる)
-        - [音声合成LSI；「AquesTalk pico LSI」による発話] (https://github.com/foobarbazfred/micropython/blob/main/sound/voice-synth-atp3012/README.md)
+        - [音声合成LSI；「AquesTalk pico LSI」による発話](https://github.com/foobarbazfred/micropython/blob/main/sound/voice-synth-atp3012/README.md)
       - I2Sによる音再生
         - [DAC(PCM5100A)による音再生(I2S接続)](3-31-sound-player-pcm5100a.md)(基礎４と共通)
         - 参考：再生したいデータをSDに保存、SDから読み込みながらI2Sバス経由でDACに送信(データ形式は非圧縮のRAWデータ(MP3ではなく、WAVやPCM等)) 
