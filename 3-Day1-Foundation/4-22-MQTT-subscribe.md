@@ -15,9 +15,7 @@
 - TOPICS： handson/sensor/volume     #  
 - message: {"value" : ＜value＞ }    # ＜value＞ := 0 - 100　(上位0埋めなし、任意の桁数)
 
-MQTTブローカから不定期に送られてくるメッセージを受信する例です。メッセージのデータ形式はJSONです。メッセージの発行者は、「4-20 MQTTメッセージを発行(Publish)」のプログラムを想定しています。
-Pythonが実行できるPCからDummyでメッセージを発行することも可能です。
-- 疑似クライアントソフト： [/src/mqtt_dashboard/client_sample_pc.py](/src/mqtt_dashboard/client_sample_pc.py)
+MQTTブローカから不定期に送られてくるメッセージを受信する例です。メッセージのデータ形式はJSONです。
 
 file : [src/4-22-f-MQTT-subscribe.py](src/4-22-f-MQTT-subscribe.py)
 ```
@@ -76,6 +74,10 @@ while True:
 # end of source
 #
 ```
+メッセージの発行者は、「4-20 MQTTメッセージを発行(Publish)」のプログラムを想定しています。
+Pythonが実行できるPCからDummyでメッセージを発行することも可能です。
+- 疑似クライアントソフト： [/src/mqtt_dashboard/client_sample_pc.py](/src/mqtt_dashboard/client_sample_pc.py)
+
 #### 補足説明
 1. ワイルドカードを指定したトピック名
   - 上記のサンプルでは、Toipcsとして、`handson/sensor/volue/001` と設定していますので、ユーザ：００１が発行したメッセージしか受信できません。受講者全員のメッセージを購読したい場合は、以下のようなワイルドカードを指定することで、メンバ全員のメッセージが受信できます。#は、マルチレベルワイルドカードと呼ばれ、配下の階層をまとめて購読する場合に使用します。一階層だけのワイルドカード、+ もあります。 これはシングルレベルワイルドカードと呼ばれます。
