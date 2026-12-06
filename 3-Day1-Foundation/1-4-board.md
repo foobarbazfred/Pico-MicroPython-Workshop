@@ -45,7 +45,15 @@ https://micropython.org/download/
 
 マイコンのコアの種類が何であるかに関して、MicroPythonを使う上では抽象化（隠蔽）されているため、アプリケーション開発においてソフトへの影響はほとんどありません。一方で、MicroPythonをカスタマイズするためMicroPython自体のビルドが必要になった時、ターゲットとするコアのアーキテクチャによって必要なコンパイラやSDKなどのビルドツールが異なります。どのコアを使っているかに関係して、ビルドの難易度や入手できる情報量も変わってくると思われます。
 
-### メモ
+### 参考資料
+- MicroPython Downloads (MicroPythonが対応しているボード一覧) 
+   - https://micropython.org/download/
+- CircuitPython Downloads (CircuitPythonが対応しているボード一覧)
+   - https://circuitpython.org/downloads
+- 秋月電子通商、マイコンボード本体リンク
+   - https://akizukidenshi.com/catalog/c/cmcuboard/
+- SwitchScience、マイコンボードリンク
+   - https://www.switch-science.com/collections/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%89
 - Seeed Studio XIAO ESP32S3 with MicroPython
   - https://wiki.seeedstudio.com/xiao_esp32s3_with_micropython/
   - https://akizukidenshi.com/goodsaffix/esp32-s3_datasheet_en.pdf
