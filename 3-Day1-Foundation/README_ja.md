@@ -4,6 +4,7 @@
 
   - センサを活用したプロト開発、IoTプロト開発に向けて
      - [マイコンを使ってどのようなシステムが作れるか](1-1-mcu-applications.md)
+     - [マイコンを使うメリット](1-1-5-why-mcu.md)
      - [扱うデータとプログラムの基本構造](1-2-data-and-program-structure.md)
      - [マイコン用アプリ開発の流れ](1-3-software-development-flow.md) 
   - マイコン基礎
