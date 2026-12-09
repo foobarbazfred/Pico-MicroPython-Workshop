@@ -93,7 +93,7 @@ try:
         idx = random.randint(0, length - 1)  # value: 0 - length-1の乱数
         message = MESSAGE_LIST[idx]
         topic = TOPIC
-        payload = json.dumps(message)
+        payload = json.dumps(message, ensure_ascii=False)
         client.publish(topic, payload)
         print(f"Published to {topic}: {payload}")
         time.sleep(3)  # 3秒ごとに送信
