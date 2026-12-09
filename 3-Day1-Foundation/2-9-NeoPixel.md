@@ -56,7 +56,7 @@ NeoPixelを使ってR/G/Bの色合いで中間値を表現したり、LEDの点�
 
 LEDがぐるぐる回るサンプルは以下です
 
-file: 2-9-ex-neopixel-rotate.py
+file : [src/2-9-ex-neopixel-rotate.py](src/2-9-ex-neopixel-rotate.py)
 ```
 #
 # file: 2-9-ex-neopixel-rotate.py
