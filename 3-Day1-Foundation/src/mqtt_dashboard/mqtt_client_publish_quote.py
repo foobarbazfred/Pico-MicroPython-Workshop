@@ -10,10 +10,11 @@ import json
 import random
 import time
 
+
 MESSAGE_LIST = [
 {
  'en' : 'It works on my machine. ',
- 'jp' : '私の環境では動いています',
+ 'jpn' : '私の環境では動いています',
  'by' : 'gemini',
 },
 {
@@ -22,7 +23,7 @@ MESSAGE_LIST = [
  'by' : 'gemini'
 },
 {
-  'en' : 'Why do programmers prefer dark mode? Because light attracts bugs. ',
+  'en' : 'Why do programmers prefer dark mode? Because light attracts bugs.',
   'jp' : 'なぜプログラマーはダークモードを好む？光には虫（バグ）が寄ってくるから',
   'by' : 'gemini',
 },
@@ -37,7 +38,7 @@ MESSAGE_LIST = [
  'by' : 'gemini'
 },
 {
-  'en' : 'It worked yesterday, and today it doesn't.',
+  'en' : "It worked yesterday, and today it doesn't.",
   'jp' : '昨日うごいていたのに今日はうごかない',
   'by' : 'foobarbazfred'
 },
@@ -54,7 +55,7 @@ MESSAGE_LIST = [
 {
   'en' : 'Talk is cheap. Show me the code. ',
   'jp' : '能書きはいいからコードを見せて',
-  'by' : 'Linus Torvalds',
+  'by' : 'by Linus Torvalds',
 },
 {
   'en' : 'First, solve the problem. Then, write the code. ',
@@ -64,7 +65,7 @@ MESSAGE_LIST = [
 {
   'en' : 'Premature optimization is the root of all evil. ',
   'jp' : '早すぎる最適化は諸悪の根源である。',
-  'by' : 'Donald Knuth',
+  'by' : ' Donald Knuth',
 }
 ]
 
