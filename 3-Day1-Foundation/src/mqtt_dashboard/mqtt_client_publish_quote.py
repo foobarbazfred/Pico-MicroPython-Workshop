@@ -14,16 +14,16 @@ import time
 MESSAGE_LIST = [
 {
  'en' : 'It works on my machine. ',
- 'jpn' : '私の環境では動いています',
+ 'jp' : '私の環境では動いています',
  'by' : 'gemini',
 },
 {
- 'en' : 'It's not a bug, it's an undocumented feature.',
+ 'en' : "It's not a bug, it's an undocumented feature.",
  'jp' : 'バグではありません！仕様書にない機能です',
  'by' : 'gemini'
 },
 {
-  'en' : 'Why do programmers prefer dark mode? Because light attracts bugs. '
+  'en' : 'Why do programmers prefer dark mode? Because light attracts bugs. ',
   'jp' : 'なぜプログラマーはダークモードを好む？光には虫（バグ）が寄ってくるから',
   'by' : 'gemini',
 },
@@ -90,7 +90,7 @@ length = len(MESSAGE_LIST)
 # メインループ：メッセージからランダムに取り出してPublish
 try:
     while True:
-        idx = random.randint(0, lenth-1)  # value: 0 - length-1の乱数
+        idx = random.randint(0, length - 1)  # value: 0 - length-1の乱数
         message = MESSAGE_LIST[idx]
         topic = TOPIC
         payload = json.dumps(message)
