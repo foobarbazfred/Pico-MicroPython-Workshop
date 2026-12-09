@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 
-# file: 
-# MQTT Publish Sample
+# file: mqtt_client_publish_quote.py
+# MQTT Publish Sample　　Quote（クォート）やあるあるを一行で発行するサンプル
 # TOPIC:  "handson/learnmqtt/samples01"
 # MESSAGE: 
 
@@ -9,7 +9,6 @@ import paho.mqtt.client as mqtt
 import json
 import random
 import time
-
 
 MESSAGE_LIST = [
 {
@@ -55,7 +54,7 @@ MESSAGE_LIST = [
 {
   'en' : 'Talk is cheap. Show me the code. ',
   'jp' : '能書きはいいからコードを見せて',
-  'by' : 'by Linus Torvalds',
+  'by' : 'Linus Torvalds',
 },
 {
   'en' : 'First, solve the problem. Then, write the code. ',
@@ -65,7 +64,7 @@ MESSAGE_LIST = [
 {
   'en' : 'Premature optimization is the root of all evil. ',
   'jp' : '早すぎる最適化は諸悪の根源である。',
-  'by' : ' Donald Knuth',
+  'by' : 'Donald Knuth',
 }
 ]
 
