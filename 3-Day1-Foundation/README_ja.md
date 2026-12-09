@@ -19,11 +19,11 @@
     - [マイコンボードにMicroPythonを焼く方法](1-9-board-setup.md)
     - [開発環境セットアップ、ツール類紹介、ファイル転送](1-10-programming-tools.md)
   - MicroPythonプログラミング
-     - [プログラミングの方法](1-11-how-to-programming.md) 
-     - [REPLを活用したボトムアッププログラミング](1-12-repl-bottom-up.md)
      - [MicroPython概要](1-6-micropython-summary.md)
         - ライブラリ活用(ライブラリ管理ツールによるモジュールインストール)
         - マイコン用プログラム開発のために標準のPython(CPython)から拡張されている部分（ソフトとハードを合わせて説明）
+     - [プログラミングの方法](1-11-how-to-programming.md) 
+     - [REPLを活用したボトムアッププログラミング](1-12-repl-bottom-up.md)
 ### 基礎２：Input/Outputの基礎/Digital/Analog(PWM)
   - [LED 点滅プログラム（通称Lチカ）(GPIO利用)](2-2-blink.md)
   - 参考：[配線が要らない最もシンプルなLED点滅](2-3-simple-blink.md)
