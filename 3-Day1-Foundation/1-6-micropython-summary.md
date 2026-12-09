@@ -23,7 +23,7 @@ https://micropython-docs-ja.readthedocs.io/ja/latest/library/machine.html#classe
 
  <img src="assets/peripheral_device_control.png" width=800>
 
-ドライバを使うソースコードの例 ：
+センサ制御用ドライバを使うソースコードの例 ：
 
 [3-6 CO2センサ(SCD41)を使う](3-6-CO2-sensor.md)
 
