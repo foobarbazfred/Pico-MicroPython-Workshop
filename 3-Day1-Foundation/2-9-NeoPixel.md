@@ -16,7 +16,7 @@ mip.install('https://raw.githubusercontent.com/foobarbazfred/Pico-MicroPython-Wo
 <img src="assets/schematics_NeoPixel.png" width=500><br>
 FreeNove様の説明ページ<br>
 https://docs.freenove.com/projects/fnk0058/en/latest/fnk0058/codes/Python/6_NeoPixel.html<br>
-組み込みモジュールとしてすでに導入されているneopixelとの衝突を避けるため、neopixel2.py等と名前を変えてMicroPythonにインストールしてください。<br>
+組み込みモジュールとしてneopixel存在しており、import文では組み込みモジュール側が優先して読み込まれます。このため、neopixel2.py等と名前を変えてMicroPythonのFlash領域に書き込んでください。<br>
 upyshを使える場合、以下でリネームできます
 ```
 from upysh import *
