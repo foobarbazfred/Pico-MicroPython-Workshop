@@ -81,6 +81,15 @@ while True:
 Pythonが実行できるPCからDummyでメッセージを発行することも可能です。
 - 疑似クライアントソフト： [src/mqtt_dashboard/client_sample_pc.py](src/mqtt_dashboard/client_sample_pc.py)
 
+### その他のTopics
+MQTT研修時間中、以下のTopicsでメッセージ配信しています。こちらもSubscribeしてみてください
+```
+# MQTT Publish Sample　　Quote（クォート）や、あるあるをMQTTで発行するサンプル
+# BROKER = "broker.emqx.io"
+# TOPIC:  "handson/learnmqtt/samples01"
+```
+ご参考：上記メッセージをPublishするコード
+
 #### 補足説明
 1. ワイルドカードを用いたトピック名指定
   - 上記のサンプルでは、Toipcsとして、`handson/sensor/volue/user001` と指定していますので、ユーザ：００１が発行したメッセージしか受信できません。受講者全員のメッセージを購読したい場合は、以下のようなワイルドカードを指定することで、メンバ全員のメッセージが受信できます。#は、マルチレベルワイルドカードと呼ばれ、配下の階層をまとめて購読する場合に使用します。一階層だけのワイルドカード、+ もあります。 これはシングルレベルワイルドカードと呼ばれます。
