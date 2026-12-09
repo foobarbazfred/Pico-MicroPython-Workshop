@@ -4,7 +4,7 @@
 MicroPython DocumentsのNeoPixel説明<br>
 [neopixel-and-apa106-driver](https://docs.micropython.org/en/latest/rp2/quickref.html#neopixel-and-apa106-driver)<br>
 
-タイミングが守れないためか組み込みモジュールのneopixelではfeeenove社のキットのフルカラーLEDが正常に動作しません。freenoveが提供するNeoPixelドライバはPIOによりタイミング制御されており、誤動作なく正確に動作します。以下に置いていますので、このライブラリを使ってください。<br>
+出力される制御信号のタイミングが仕様と一致しないのか、組み込みモジュールのneopixelではfeeenove社のキットのフルカラーLEDが正常に動作しません。freenoveが提供するNeoPixelドライバはPIOによりタイミング制御されており、誤動作なく動作します。以下に置いていますので、このライブラリを使ってください。<br>
 https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/3-Day1-Foundation/src/lib/neopixel.py<br>
 mipを使ってインストールすることもできます
 ```
