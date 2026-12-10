@@ -113,7 +113,8 @@ I2CLcdが提供する関数
 ```
 
 ###  参考資料
-  - https://cdn.sparkfun.com/assets/2/7/5/5/f/st7066.pdf
+  - ディスプレイコントローラ、ST7066の仕様書 ST7066 Dot Matrix LCD Controller/Driver 
+    - https://cdn.sparkfun.com/assets/2/7/5/5/f/st7066.pdf
   - FreeNoveから提供されるLCD用ドライバ
     - https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/LCD_API.py
     - https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/I2C_LCD.py
