@@ -55,7 +55,7 @@ mip.install('https://raw.githubusercontent.com/foobarbazfred/Pico-MicroPython-Wo
 ```
 
 ### CO2測定プログラム
-libに配置したscd41用ドライバを使ってCO2を測定するプログラムです。1分おきに空気質の情報をシリアルコンソールに出力します。１分よりも短い周期で測定したい場合は、`time.sleep(60)`の待ち時間の値を短く設定してください。
+libに配置したscd41用ドライバを使ってCO2を測定するプログラムです。1分おきに空気質の情報をシリアルコンソールに出力します。１分よりも短い周期で測定したい場合は、`time.sleep(60)`の待ち時間の値を短く設定してください。極端に短くするとCO2センサが正常に動作しません。
 
 file : [src/3-6-f-co2-sensor.py](src/3-6-f-co2-sensor.py)
 ```
@@ -124,16 +124,18 @@ lcd.move_to(0, 0)   # clearすると0,0に設定されますが念のため
 lcd.putstr(" ### Hello and \n  good bye ####")
 ```
 
-接続
-- CO2センサ：　I2C_SCL = 5,  I2C_SDA = 4
-- LCD ディスプレイ： scl=Pin(19), sda=Pin(18)
+#### 空気質情報をLCDに表示する例
+CO2センサで測定した空気質情報をLCDに表示するサンプルコードです。センサやCLDとの接続は以下を使っています。
+接続Pin
+- CO2センサ：　I2Cクロック(I2C_SCL) : GP5,  I2Cデータ(I2C_SDA) : GP4
+- LCD ディスプレイ： I2Cクロック(I2C_SCL) : GP19, I2Cデータ(I2C_SDA) : GP18
 
 
 ```
-# file : 3-6-f-co2-sensor.py
-# 機能：I2C接続のCO2センサ(SCD41)から温度・湿度・CO2濃度を定期的に読み取り表示するサンプル
-# 機能：I2C接続のキャラクタ液晶ディスプレイ(16×2)を初期化し、文字列を表示するサンプル
-#
+# file : 3-6-ex-co2-sensor-w-lcd.py
+# 機能：I2C接続のCO2センサ(SCD41)から温度・湿度・CO2濃度を定期的に読み取る
+# 　　　得られた空気質情報をI2C接続のキャラクタ液晶ディスプレイ(16×2)に表示する
+# 備考：キャラクタディスプレイで表示できる桁数が限られるので、温度、湿度は単位を省略しています
 #
 
 import time
@@ -153,24 +155,21 @@ CO2_I2C_SDA = 4
 LCD_I2C_SCL = 19
 LCD_I2C_SDA = 18
 
-
-
 def main():
 
     #
     # setup
     #
-    # setup i2c bus for LCD
+    # setup I2C bus for LCD
     i2c_lcd = I2C(1, scl=Pin(LCD_I2C_SCL), sda=Pin(LCD_I2C_SDA), freq=40_000)
-    lcd = I2CLcd(i2c_lcd, LCD_ADDR, 2, 16)
+    lcd = I2CLcd(i2c_lcd, LCD_ADDR, 2, 16)   # 2,16 = 2行、16桁
 
     lcd.clear()
     lcd.move_to(0, 0)   # clearすると0,0に設定されますが念のため
     lcd.putstr(" Air Quality")
 
-    # setup i2c bus for sensor
+    # setup I2C bus for CO2 sensor
     i2c_co2 = I2C(0, scl=Pin(CO2_I2C_SCL), sda=Pin(CO2_I2C_SDA), freq=20_000)
-
     init_sensor(i2c_co2)
     time.sleep(5)        # wait until sensor is ready
 
@@ -189,10 +188,8 @@ def main():
             lcd.putstr(disp_str)
         time.sleep(20)
 
-if __name__ == '__main__':    
-   main()    
+main()    
 ```    
-
 
 ### ご参考；Thonnyのグラフ描画機能
 Thonnyにはグラフ描画機能があります。[Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)をご参照ください。
