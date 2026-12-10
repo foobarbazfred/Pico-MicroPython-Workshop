@@ -59,6 +59,7 @@ Thonnyを使ってインストールする場合は、下記URLにアクセス�
 LCDを初期化して簡単な文字列を表示します。
 ```
 from machine import I2C
+from machine import Pin
 from I2C_LCD import I2CLcd
 LCD_ADDR = 0x27
 
