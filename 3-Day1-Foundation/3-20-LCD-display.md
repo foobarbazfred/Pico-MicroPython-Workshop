@@ -18,7 +18,8 @@ LCDの制御信号(I2C)に対して以下のピン(GP番号)で接続してく�
 
 シルク印刷では、GND : VSS, 5V : VDDとなっています。LCDは電源が5Vでので、Pico2Wの物理ピン番号40番に接続してください。
 
-先ほど説明に従い、HW I2Cを使いI2C_1で接続してみます。
+センサー等、他の入力用デバイスがI2C_0を使うことを想定して、LCDではI2C_1を使います。<br>
+以下REPLを使って動作確認します。
 ```
 from machine import Pin, I2C
 i2c_1 = I2C(1, scl=Pin(19), sda=Pin(18), freq=400_000)
@@ -33,14 +34,14 @@ hex(i2c_1.scan()[0])   # 16進表示で確認
 >>> hex(i2c_1.scan()[0])
 '0x27'
 ```
-IOとしてどのPinを使用しているか、i2c_1と入力すると確認できます
+REPLにおいて、i2c_1と入力するとIOとしてどのPinを使用しているか再確認できます
 ```
 >>> i2c_1
 I2C(1, freq=40000, scl=19, sda=18, timeout=40000)
 ```
 上記結果より、I2Cハードブロック１，SCK:GPIO19、SDA:GPIO18, I2Cバスのクロック40KHz (40_000)であることが分かります。
 LCDに文字を表示するには、RAM領域にASCIIコードを書き込む必要があります。プログラムですべて実装するのは大変なので、LCD用ドライバを活用して、プログラム量を減らせられます。
-16x2のLCD用ドライバは多種存在しますが、今回使っているキットのメーカが提供するLCDドライバ(I2C_LCD1602)を活用します。
+16x2のLCD用ドライバは多種存在しますが、今回使っているキットのFreeNove社が提供するLCDドライバ(I2C_LCD1602)を利用します。
 
 MIPを使えばGitHub上のソースを直接MicroPythonにインストールすることができます。下記URLはLCD DriverのRAWファイルが取得できるURLです。
 ```
@@ -53,7 +54,8 @@ Thonnyを使ってインストールする場合は、下記URLにアクセス�
  - https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/LCD_API.py
  - https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/I2C_LCD.py
 
-### LCDの初期化
+### LCDの初期化と文字列出力
+LCDを初期化して簡単な文字列を表示します。
 ```
 from machine import I2C
 from I2C_LCD import I2CLcd
@@ -80,11 +82,8 @@ lcd.clear()
 lcd.move_to(0, 1)   # カーソル位置を(0, 1)に設定する
 lcd.putstr("     bye!! ")
 ```
-センサー等、他の入力用デバイスがI2C_0を使うことを想定して、LCDはI2C_1を使います<br>
 
-
-
-ソース一式をまとめると以下
+上記の手順をソース一式にまとめると以下の通りです。
 
 file : [src/3-20-f-lcd-display.py](src/3-20-f-lcd-display.py)
 ```
