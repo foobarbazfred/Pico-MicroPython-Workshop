@@ -40,14 +40,16 @@ I2C(1, freq=40000, scl=19, sda=18, timeout=40000)
 LCDに文字を表示するには、RAM領域にASCIIコードを書き込む必要があります。プログラムですべて実装するのは大変なので、LCD用ドライバを活用して、プログラム量を減らせられます。
 LCD用ドライバとして＃＃＃、＃＃＃、＃＃＃がありますが、今回使っているキットのメーカが提供するLCDドライバ(I2C_LCD1602)を活用します。
 
-MIPを使えばGitHub上のソースを直接MicroPythonにインストールすることができます。
+MIPを使えばGitHub上のソースを直接MicroPythonにインストールすることができます。下記URLはLCD DriverのRAWファイルが取得できるURLです。
 ```
 import mip
 mip.install('https://raw.githubusercontent.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/refs/heads/master/Python/Python_Libraries/LCD_API.py')
 mip.install('https://raw.githubusercontent.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/refs/heads/master/Python/Python_Libraries/I2C_LCD.py')
 ```
-上記URLはLCD DriverのRAWファイルが取得できるURLです。
-
+Thonnyを使ってインストールする場合は、下記URLにアクセスしてソースコードを入手してPico2Wに保存してください。
+- LCD用ドライバ
+ - https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/LCD_API.py
+ - https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi_Pico/blob/master/Python/Python_Libraries/I2C_LCD.py
 
 ### LCDの初期化
 ```
