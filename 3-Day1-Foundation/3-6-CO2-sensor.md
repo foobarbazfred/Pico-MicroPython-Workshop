@@ -125,8 +125,9 @@ lcd.putstr(" ### Hello and \n  good bye ####")
 ```
 
 接続
-- CO2センサ：
-- LCD ディスプレイ：  
+- CO2センサ：　I2C_SCL = 5,  I2C_SDA = 4
+- LCD ディスプレイ： scl=Pin(19), sda=Pin(18)
+
 
 ```
 # file : 3-6-f-co2-sensor.py
