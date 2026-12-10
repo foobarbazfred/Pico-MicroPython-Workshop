@@ -81,6 +81,7 @@ while True:
 file : [src/mqtt_dashboard/dashboard.html](src/mqtt_dashboard/dashboard.html)<br>
 
 上記HTMLファイルをブラウザで表示すると、JavaScriptが実行され、MQTT Clientとして動作します。トピックとして、handson/sensor/volume/user001  ～　handson/sensor/volume/user016をサブスクライブしています。<img src="assets/mqtt_dashboard.png" width=600><br>
+ご注意：このHTMLコードはJavaScirptが実行されMQTT Clientとして動作します。この時MQTTプロトコルが使われますので1883ポートを使います。もし学校内のネットワーク等、1883ポートが不許可の場合、正しく動作しません。LTEルータ配下等、ポート制限のないネットワークでお使いください。<br>
 補足：このコードはCopilotに依頼して生成されたものです(JS苦手なので生成AIに丸投げで自分では何も加工していません)。<br>改めて読み直すと、Topicsの上位階層でサブスクライブした方が良いのではと思いました。
 
 
