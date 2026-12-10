@@ -124,6 +124,70 @@ lcd.move_to(0, 0)   # clearすると0,0に設定されますが念のため
 lcd.putstr(" ### Hello and \n  good bye ####")
 ```
 
+接続
+- CO2センサ：
+- LCD ディスプレイ：  
+
+```
+# file : 3-6-f-co2-sensor.py
+# 機能：I2C接続のCO2センサ(SCD41)から温度・湿度・CO2濃度を定期的に読み取り表示するサンプル
+# 機能：I2C接続のキャラクタ液晶ディスプレイ(16×2)を初期化し、文字列を表示するサンプル
+#
+#
+
+import time
+from machine import Pin
+from machine import I2C
+
+from scd41 import *
+from I2C_LCD import I2CLcd
+
+LCD_ADDR = 0x27
+
+# Sensor I2C Connection Pin Assign
+I2C_SDA = 4
+I2C_SCL = 5
+
+
+def main():
+
+    #
+    # setup
+    #
+    # setup i2c bus for LCD
+    i2c_lcd = I2C(1, scl=Pin(19), sda=Pin(18), freq=40_000)
+    lcd = I2CLcd(i2c_lcd, LCD_ADDR, 2, 16)
+
+    lcd.clear()
+    lcd.move_to(0, 0)   # clearすると0,0に設定されますが念のため
+    lcd.putstr(" Air Quality")
+
+    # setup i2c bus for sensor
+    i2c_co2 = I2C(0, scl=Pin(I2C_SCL), sda=Pin(I2C_SDA), freq=20_000)
+
+    init_sensor(i2c_co2)
+    time.sleep(5)        # wait until sensor is ready
+
+    #
+    # loop
+    #
+    while True:
+        temp, hum, co2 = read_measurement(i2c_co2)
+        if temp is None:
+            print(f"temp: --.-- C, hum: --.-- %, CO2: ---- ppm")           
+        else:
+            print(f"temp: {temp:.2f}C, hum: {hum:.2f} %, CO2: {co2} ppm")
+            lcd.clear()
+            lcd.move_to(0, 0)   # clearすると0,0に設定されますが念のため
+            disp_str = f'CO2: {co2} ppm\nT: {temp:.1f}, H: {hum:.1f}'
+            lcd.putstr(disp_str)
+        time.sleep(20)
+
+if __name__ == '__main__':    
+   main()    
+```    
+
+
 ### ご参考；Thonnyのグラフ描画機能
 Thonnyにはグラフ描画機能があります。[Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)をご参照ください。
 
