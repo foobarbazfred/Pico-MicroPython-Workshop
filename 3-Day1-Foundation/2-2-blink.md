@@ -65,6 +65,10 @@ while True:
 ```
 ```
 import time
+from machine import Pin
+led = Pin(16, Pin.OUT)
+sw = Pin(15, Pin.IN, Pin.PULL_UP)
+
 while True:
     print(sw.value())
     time.sleep(0.5)
