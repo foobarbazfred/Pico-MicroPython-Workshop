@@ -126,10 +126,11 @@ lcd.putstr(" ### Hello and \n  good bye ####")
 
 #### 空気質情報をLCDに表示する例
 CO2センサで測定した空気質情報をLCDに表示するサンプルコードです。センサやCLDとの接続は以下を使っています。
-接続Pin
-- CO2センサ：　I2Cクロック(I2C_SCL) : GP5,  I2Cデータ(I2C_SDA) : GP4
-- LCD ディスプレイ： I2Cクロック(I2C_SCL) : GP19, I2Cデータ(I2C_SDA) : GP18
+- 接続Pin
+  - CO2センサ：　I2Cクロック(I2C_SCL) : GP5, I2Cデータ(I2C_SDA) : GP4
+  - LCD ディスプレイ： I2Cクロック(I2C_SCL) : GP19, I2Cデータ(I2C_SDA) : GP18
 
+- src: [src/3-6-ex-co2-sensor-w-lcd.py](src/3-6-ex-co2-sensor-w-lcd.py)
 
 ```
 # file : 3-6-ex-co2-sensor-w-lcd.py
