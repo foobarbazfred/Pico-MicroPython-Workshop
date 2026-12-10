@@ -145,9 +145,14 @@ from I2C_LCD import I2CLcd
 
 LCD_ADDR = 0x27
 
-# Sensor I2C Connection Pin Assign
-I2C_SDA = 4
-I2C_SCL = 5
+# I2C Connection Pin Assign for CO2 Sensor 
+CO2_I2C_SCL = 5
+CO2_I2C_SDA = 4
+
+# I2C Connection for CLD
+LCD_I2C_SCL = 19
+LCD_I2C_SDA = 18
+
 
 
 def main():
@@ -156,7 +161,7 @@ def main():
     # setup
     #
     # setup i2c bus for LCD
-    i2c_lcd = I2C(1, scl=Pin(19), sda=Pin(18), freq=40_000)
+    i2c_lcd = I2C(1, scl=Pin(LCD_I2C_SCL), sda=Pin(LCD_I2C_SDA), freq=40_000)
     lcd = I2CLcd(i2c_lcd, LCD_ADDR, 2, 16)
 
     lcd.clear()
@@ -164,7 +169,7 @@ def main():
     lcd.putstr(" Air Quality")
 
     # setup i2c bus for sensor
-    i2c_co2 = I2C(0, scl=Pin(I2C_SCL), sda=Pin(I2C_SDA), freq=20_000)
+    i2c_co2 = I2C(0, scl=Pin(CO2_I2C_SCL), sda=Pin(CO2_I2C_SDA), freq=20_000)
 
     init_sensor(i2c_co2)
     time.sleep(5)        # wait until sensor is ready
