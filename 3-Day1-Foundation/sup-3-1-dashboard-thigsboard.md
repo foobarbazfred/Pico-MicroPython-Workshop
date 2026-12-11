@@ -76,9 +76,9 @@ curlコマンドやmosquittoコマンドによるデータ送信テストを確�
 from umqtt.simple import MQTTClient
 import json
 
-MQTT_SERVER = "192.168.10.125"
+MQTT_SERVER = "192.168.10.125"    # ThinsBoardを稼働させているサーバ（Raspberry Pi 等）
 MQTT_PORT = 1883
-CLIENT_ID = "pico_client_001"
+CLIENT_ID = "pico_client_001"    # ユニークなClient ID
 ACCESS_TOKEN = "U8xxxxxxxxxXg"  # ThingsBoardから振り出されたアクセストークンを設定
 TOPIC = "v1/devices/me/telemetry"
 
@@ -114,3 +114,45 @@ def send_telemetry():
 send_telemetry()
 ```
 
+Pico2W サンプルClient(室温をランダムにPublishする)(Geminiによる生成)
+```
+import json
+from umqtt.simple import MQTTClient
+import random
+import time
+
+# connect
+CLIENT_ID = "pico2w_client"     # uniq id
+BROKER = "11.22.33.44"          # Server IP 
+PORT = 1883
+TOPIC = b"v1/devices/me/telemetry"  # us bytes
+ACCESS_TOKEN = "7xxxxxxxxEL"  # 
+
+# init client
+client = MQTTClient(
+    client_id=CLIENT_ID,
+    server=BROKER,
+    port=PORT,
+    user=ACCESS_TOKEN,
+    password=""
+)
+
+try:
+    # connect to broker
+    client.connect()
+    print("Connected to ThingsBoard")
+
+    for i in range(1000):
+        # publish data
+        payload = json.dumps({"temperature": 25 * random.random()})
+
+        # publish
+        client.publish(TOPIC, payload.encode("utf-8"), qos=1)
+        print("Published:", payload)
+        time.sleep(5)
+
+finally:
+    # disconnect
+    client.disconnect()
+    print("Disconnected")
+```

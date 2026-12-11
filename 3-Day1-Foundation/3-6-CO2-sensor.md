@@ -64,6 +64,8 @@ file : [src/3-6-f-co2-sensor.py](src/3-6-f-co2-sensor.py)
 # 機能：I2C接続のCO2センサ(SCD41)から温度・湿度・CO2濃度を定期的に読み取り表示するサンプル
 #
 import time
+from machine import I2C
+from machine import Pin
 from scd41 import *
 
 # Sensor I2C Connection Pin Assign
@@ -77,7 +79,7 @@ def main():
     #
     
     # setup i2c bus for sensor
-    i2c = I2C(0, scl=Pin(I2C_SCL), sda=Pin(I2C_SDA), freq=20_000)
+    i2c = I2C(0, scl=Pin(I2C_SCL), sda=Pin(I2C_SDA), freq=20_000, timeout=100_000)
     
     # >>> hex(i2c.scan()[0])
     # '0x62'
@@ -115,7 +117,7 @@ from I2C_LCD import I2CLcd
 LCD_ADDR = 0x27
 
 # setup LCD
-i2c_1 = I2C(1, scl=Pin(19), sda=Pin(18), freq=40_000)
+i2c_1 = I2C(1, scl=Pin(19), sda=Pin(18), freq=40_000, timeout=100_000)
 lcd = I2CLcd(i2c_1, LCD_ADDR, 2, 16)
 
 # display messages to LCD
@@ -126,10 +128,11 @@ lcd.putstr(" ### Hello and \n  good bye ####")
 
 #### 空気質情報をLCDに表示する例
 CO2センサで測定した空気質情報をLCDに表示するサンプルコードです。センサやCLDとの接続は以下を使っています。
-接続Pin
-- CO2センサ：　I2Cクロック(I2C_SCL) : GP5,  I2Cデータ(I2C_SDA) : GP4
-- LCD ディスプレイ： I2Cクロック(I2C_SCL) : GP19, I2Cデータ(I2C_SDA) : GP18
+- 接続Pin
+  - CO2センサ：　I2Cクロック(I2C_SCL) : GP5, I2Cデータ(I2C_SDA) : GP4
+  - LCD ディスプレイ： I2Cクロック(I2C_SCL) : GP19, I2Cデータ(I2C_SDA) : GP18
 
+- src: [src/3-6-ex-co2-sensor-w-lcd.py](src/3-6-ex-co2-sensor-w-lcd.py)
 
 ```
 # file : 3-6-ex-co2-sensor-w-lcd.py
@@ -169,7 +172,7 @@ def main():
     lcd.putstr(" Air Quality")
 
     # setup I2C bus for CO2 sensor
-    i2c_co2 = I2C(0, scl=Pin(CO2_I2C_SCL), sda=Pin(CO2_I2C_SDA), freq=20_000)
+    i2c_co2 = I2C(0, scl=Pin(CO2_I2C_SCL), sda=Pin(CO2_I2C_SDA), freq=20_000, timeout=100_000)
     init_sensor(i2c_co2)
     time.sleep(5)        # wait until sensor is ready
 
@@ -195,6 +198,8 @@ main()
 Thonnyにはグラフ描画機能があります。[Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)をご参照ください。
 
 ### 参考資料
+- FreenoveのCO2センサ説明ページ
+- Freenove提供のドライバ
 - Sensirion SCD41 Products
   - https://sensirion.com/jp/products/catalog/SCD41
 - Sensirion SCD4x DataSheet
