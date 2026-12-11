@@ -25,11 +25,28 @@ MEMBER_ID=010
 TOPIC = f"ptu-seminar/practical/pico-control/pico{MEMBER_ID:03d}"
 CLIENT_ID = f'rpi_pico_{MEMBER_ID:03d}'
 
+
+from machine import Pin
+from rp2 import bootsel_button
+
+# setup for LED Pin
+led = Pin('LED', Pin.OUT)
+led.off()
+# bootsel_button()
+
 # define for call back when received message
 def sub_cb(topic, msg):
     topic_str = topic.decode('utf-8', 'replace')   # convert: bytes -> str
     msg_json = json.loads(msg.decode('utf-8', 'replace'))  # convert : bytes- > str -> dic 
     print(topic_str, msg_json)
+    if 'control' in msg_json:
+        control = msg_json['control']
+        if control == 'led_on':
+             led.on()
+        elif control == 'led_off':
+             led.off()
+        else:
+             print('unk command')
 
 def connect():
     print(f'Connected to MQTT Broker {BROKER}')
