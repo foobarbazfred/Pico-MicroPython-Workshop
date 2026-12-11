@@ -38,12 +38,24 @@ MEMBER_ID = 1
 CLIENT_ID = f'rpi_pico_{MEMBER_ID:03d}'
 TOPIC = TOPIC_BASE + f"{MEMBER_ID:03d}"
 
+#
+# setup LED
+#
+
+
 # define for call back when received message
 def sub_cb(topic, msg):
     topic_str = topic.decode('utf-8', 'replace')   # convert: bytes -> str
     msg_json = json.loads(msg.decode('utf-8', 'replace'))  # convert : bytes- > str -> dic 
     print(topic_str, msg_json)
-
+    if 'congrol' in msg_json:
+         control = msg_json['control']
+         if control == 'on':
+              led.on()
+         elif control == 'off':
+              led.off()
+         else:
+              print('unkown control')
 def connect():
     print(f'Connected to MQTT Broker {BROKER}')
     client = MQTTClient(CLIENT_ID, BROKER, PORT)
