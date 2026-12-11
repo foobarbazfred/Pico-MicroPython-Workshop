@@ -87,6 +87,12 @@ class HC_SR04:
 
 上記ドライバを使った距離測定プログラムは以下です。距離センサを接続して、正しく測定されるか確認しましょう。
 
+```
+import mip
+mip.install('https://raw.githubusercontent.com/foobarbazfred/Pico-MicroPython-Workshop/refs/heads/main/3-Day1-Foundation/src/lib/hc_sr04.py')
+```
+
+
 file : [src/3-8-f-distance-sensor.py](src/3-8-f-distance-sensor.py)
 ```
 #
