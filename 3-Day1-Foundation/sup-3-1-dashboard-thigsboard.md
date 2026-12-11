@@ -76,9 +76,9 @@ curlコマンドやmosquittoコマンドによるデータ送信テストを確�
 from umqtt.simple import MQTTClient
 import json
 
-MQTT_SERVER = "192.168.10.125"
+MQTT_SERVER = "192.168.10.125"    # ThinsBoardを稼働させているサーバ（Raspberry Pi 等）
 MQTT_PORT = 1883
-CLIENT_ID = "pico_client_001"
+CLIENT_ID = "pico_client_001"    # ユニークなClient ID
 ACCESS_TOKEN = "U8xxxxxxxxxXg"  # ThingsBoardから振り出されたアクセストークンを設定
 TOPIC = "v1/devices/me/telemetry"
 
