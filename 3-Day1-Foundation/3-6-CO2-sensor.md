@@ -172,7 +172,7 @@ def main():
     lcd.putstr(" Air Quality")
 
     # setup I2C bus for CO2 sensor
-    i2c_co2 = I2C(0, scl=Pin(CO2_I2C_SCL), sda=Pin(CO2_I2C_SDA), freq=20_000)
+    i2c_co2 = I2C(0, scl=Pin(CO2_I2C_SCL), sda=Pin(CO2_I2C_SDA), freq=20_000, timeout=100_000)
     init_sensor(i2c_co2)
     time.sleep(5)        # wait until sensor is ready
 
