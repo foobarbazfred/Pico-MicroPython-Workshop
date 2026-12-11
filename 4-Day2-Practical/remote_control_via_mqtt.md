@@ -228,3 +228,6 @@ HTML/JavaScriptでMQTT Publishするソース書けますか？
 </body>
 </html>
 ```
+ブラウザ表示例
+
+<img src="assets/remote-control-by-mqtt.png" width=300>
