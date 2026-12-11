@@ -118,10 +118,10 @@ while True:
         distance, pulse_width = ret 
   #print(pulse_width)
 
-  report = f"dist: {distance:0.2f} cm\npulse: {pulse_width} usec"
-  print("-------------------")
-  print(report)
-  time.sleep(1)
+    report = f"dist: {distance:0.2f} cm\npulse: {pulse_width} usec"
+    print("-------------------")
+    print(report)
+    time.sleep(1)
 
 # end of file
 ```
