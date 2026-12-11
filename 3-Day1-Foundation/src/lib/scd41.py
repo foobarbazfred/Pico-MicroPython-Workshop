@@ -29,6 +29,14 @@ def init_sensor(i2c):
     stat = start_periodic_measurement(i2c)
     return stat
 
+def stop_sensor(i2c):
+    stat = stop_periodic_measurement(i2c)
+    return stat
+
+def start_sensor(i2c):
+    stat = start_periodic_measurement(i2c)
+    return stat
+
 def get_serial_number(i2c, verbose=False):
     if verbose:
         print("--- get serial number -----");
