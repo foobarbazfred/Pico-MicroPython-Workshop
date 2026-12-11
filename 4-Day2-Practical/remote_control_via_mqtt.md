@@ -21,7 +21,7 @@ from umqtt.simple import MQTTClient
 # define MQTT Broker
 BROKER = "broker.emqx.io"
 PORT = 1883
-MEMBER_ID=010
+MEMBER_ID = 10
 TOPIC = f"ptu-seminar/practical/pico-control/pico{MEMBER_ID:03d}"
 CLIENT_ID = f'rpi_pico_{MEMBER_ID:03d}'
 
