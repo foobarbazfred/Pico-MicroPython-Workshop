@@ -71,4 +71,4 @@
     - [ThingsBoardによるIoT プラットフォーム実装](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/3-Day1-Foundation/sup-3-1-dashboard-thigsboard.md)
 
 ## プロトタイプ開発成果
-- [2025年度講習　受講者様による試作アプリの記録](hands-on-projects)
+- [2025年度、2025年度　受講者様による試作アプリの記録](hands-on-projects)
