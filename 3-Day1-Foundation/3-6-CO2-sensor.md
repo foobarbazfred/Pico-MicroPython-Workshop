@@ -198,6 +198,8 @@ main()
 Thonnyにはグラフ描画機能があります。[Thonnyのグラフ描画機能を使う](sup-3-5-plot-by-Thonny.md)をご参照ください。
 
 ### 参考資料
+- FreenoveのCO2センサ説明ページ
+- Freenove提供のドライバ
 - Sensirion SCD41 Products
   - https://sensirion.com/jp/products/catalog/SCD41
 - Sensirion SCD4x DataSheet
