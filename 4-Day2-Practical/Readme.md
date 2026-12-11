@@ -60,6 +60,7 @@
 - ねらい：IoT　システムを試作する
 - アプリの例：
   - プロトタイプ作成のプログラミング環境としてNode-REDを提供します。ダッシュボードにより計測データをグラフ化できます。
+    - [Node-REDを用いたIoTダッシュボード構築](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/3-Day1-Foundation/sup-3-2-dashboard-node-red.md)
   - センサで収集したデータをIoT PF にアップロード、温湿度や人の流量を見える化する
      - [ダッシュボードその１](aq_sensor_IoT_Dashbard.md)
      - [ダッシュボードその２](aq_sensor_IoT_Dashbard2.md)
@@ -70,4 +71,4 @@
     - [ThingsBoardによるIoT プラットフォーム実装](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/3-Day1-Foundation/sup-3-1-dashboard-thigsboard.md)
 
 ## プロトタイプ開発成果
-- [2025年度講習　受講者様による試作アプリの記録](hands-on-projects)
+- [受講者様による試作アプリの記録](hands-on-projects)

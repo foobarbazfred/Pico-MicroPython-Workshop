@@ -13,18 +13,18 @@
   - IoTシステムに適用できるプロトタイプ開発
 ## セミナー実施方針
 - [研修実施方針](https://github.com/foobarbazfred/Pico-MicroPython-Workshop/blob/main/1-Workshop%20Guidelines/Readme_ja.md)
+- [研修タイムテーブル](1-Workshop%20Guidelines/schedule_ja.md)
 ## 教材について
 - [研修で用いる教材と関連ドキュメント一式](2-Training-Equipment/Readme_ja.md)
 ## 研修コンテンツ
 - [１日目 基礎編](3-Day1-Foundation/README_ja.md)
 - [２日目 実践編](4-Day2-Practical/README_ja.md)
-- [研修タイムテーブル](1-Workshop%20Guidelines/schedule_ja.md)
 ## 本リポジトリの位置づけ
 - 研修資料、サンプルコードを本リポジトリで管理します
 - テキストやサンプルコードは全て公開資料としています
 - MITライセンスですので自由にお使いください
 - 研修を通して試作された作品について、合意をいただければ受講生の作品としてこちらに登録します
-  -  [2025年度、2026年度　受講者様による試作アプリの記録](4-Day2-Practical/hands-on-projects)
+  - [受講者様による試作アプリの記録](4-Day2-Practical/hands-on-projects)
 ## 本セミナーで扱っていないテーマ
 - 電源まわり(蓄電池制御、省電力機構)
 - 無線通信(Bluetooth)　(※Wi-Fiは使います)
