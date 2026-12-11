@@ -157,8 +157,12 @@ lcd.clear()
 
 # loop
 while True:
-
-    distance, pulse_width = hc_sr04.measure() 
+    ret = hc_sr04.measure()
+    if ret == -1:
+        print('error')
+        continue
+    else:
+        distance, pulse_width = ret 
     report = f"dist: {distance:0.2f} cm\npulse: {pulse_width} usec"
     report_lcd = f"d: {distance:0.2f} cm\np: {pulse_width} us"
 
