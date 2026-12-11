@@ -79,7 +79,7 @@ def main():
     #
     
     # setup i2c bus for sensor
-    i2c = I2C(0, scl=Pin(I2C_SCL), sda=Pin(I2C_SDA), freq=20_000)
+    i2c = I2C(0, scl=Pin(I2C_SCL), sda=Pin(I2C_SDA), freq=20_000, timeout=100_000)
     
     # >>> hex(i2c.scan()[0])
     # '0x62'
@@ -117,7 +117,7 @@ from I2C_LCD import I2CLcd
 LCD_ADDR = 0x27
 
 # setup LCD
-i2c_1 = I2C(1, scl=Pin(19), sda=Pin(18), freq=40_000)
+i2c_1 = I2C(1, scl=Pin(19), sda=Pin(18), freq=40_000, timeout=100_000)
 lcd = I2CLcd(i2c_1, LCD_ADDR, 2, 16)
 
 # display messages to LCD
