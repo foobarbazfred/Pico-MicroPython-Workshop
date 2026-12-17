@@ -87,4 +87,5 @@ print(sta.ifconfig())
 ### ご参考
 - 本テキストでは、MicroPython の組み込みモジュールを使ってWebServerを実現しています。外部ライブラリのmicrodotフレームワークを活用するともう少し短いコードでWebServerを実現できそうです。
   - microdotのサイト：https://microdot.readthedocs.io/
+  - https://github.com/miguelgrinberg/microdot
 - プリミティブなHTMLでページを記述しているため、ブラウザ上に表示されるウエブページは簡素なものですが、JavaScriptを活用してデザインを工夫すると見栄えが良くなります。 
