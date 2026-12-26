@@ -1,11 +1,11 @@
 ### microdotによるWebServer構築
 
-microdotモジュールのインストール
+microdotモジュール(file: microdot.py)のインストール
 ```
 import mip
 mip.install('https://raw.githubusercontent.com/miguelgrinberg/microdot/refs/heads/main/src/microdot/microdot.py')
 ```
-websocketも使う場合は下記モジュールもインストール必要
+websocketも使う場合はwebsocket用モジュール(file: websocket.py)もインストール必要
 ```
 mip.install('https://raw.githubusercontent.com/miguelgrinberg/microdot/refs/heads/main/src/microdot/websocket.py')
 ```
