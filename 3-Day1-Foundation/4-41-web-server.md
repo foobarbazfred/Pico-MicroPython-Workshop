@@ -10,7 +10,7 @@ websocketも使う場合はwebsocket用モジュール(file: websocket.py)とhel
 mip.install('https://raw.githubusercontent.com/miguelgrinberg/microdot/refs/heads/main/src/microdot/websocket.py')
 mip.install('https://raw.githubusercontent.com/miguelgrinberg/microdot/refs/heads/main/src/microdot/helpers.py')
 ```
-上記は、/lib/microdot/ フォルダ配下に配置必要。また、file:/lib/microdot/__init__.pyを作成して配置。内容は以下
+上記は、/lib/microdot/ フォルダ配下に配置必要。また、file:/lib/microdot/\_\_init__.pyを作成して配置。内容は以下
 ```
 from .microdot import *
 ```
